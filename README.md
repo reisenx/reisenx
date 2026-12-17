@@ -6,7 +6,7 @@
 - ✨ I graduated from Suankularb Wittayalai School, GATE Program (OSK141)
 - 🌱 I'm currently learning Python, C, C++, Java, HTML, CSS, JavaScript and TypeScript.
 - 📚 I'm interested in Website Development, Software Development, Game Development and more!
-- 💻 Please click here to view [my Resume](https://drive.google.com/file/d/15n0U-s-VxX_2lOaQXWJpN1xlmBDa2kdY/view?usp=drive_link)
+- 💻 Please click here to view [my Resume](resume/pdf/worralop_srichainont_resume_2026.pdf)
 
 <h2 align="left">🌱 Projects</h2>
 
