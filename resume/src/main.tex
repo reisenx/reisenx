@@ -1,0 +1,105 @@
+\documentclass{components/resume}
+\usepackage{components/macros}
+
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+  {\LARGE \textbf{Worralop Srichainont}}\par\vspace{4pt}
+  \small Nonthaburi, Thailand $|$ \textbf{Phone:} (+66) 88-978-4042 $|$ \textbf{Email:} \href{mailto:worralop.sric@gmail.com}{worralop.sric@gmail.com}\par
+  \textbf{LinkedIn:} \href{https://linkedin.com/in/worralop-sric}{linkedin.com/in/worralop-sric} $|$
+  \textbf{GitHub:} \href{https://github.com/reisenx}{github.com/reisenx}
+\end{center}
+
+%----------EDUCATION----------
+\section{Education}
+\resumeEntry{Chulalongkorn University, Thailand}{Aug 2023 -- Expected 2027}
+  {Bachelor of Engineering in Computer Engineering}{GPA: 3.63 (expecting 1\textsuperscript{st} honor)}
+\vspace{4pt}
+\resumeEntry{Ramkhamhaeng University, Thailand}{Aug 2020 -- Oct 2025}
+  {Bachelor of Arts in English}{}
+% \vspace{4pt}
+% \resumeEntry{Suankularb Wittayalai School, Thailand}{May 2020 -- Mar 2022}
+%   {Gifted and Talented Program (GATE Program)}{GPA: 3.83}
+
+%----------EXPERIENCES----------
+\section{Experiences}
+\resumeEntry{Agoda Services Co., Ltd.}{May 2026 -- Sep 2026}{Backend Software Engineer Intern}{Kotlin, .NET, GraphQL, Docker, Kubernetes, GitLab}
+\begin{resumeitems}
+  \resumeItem{Worked in the Tax Core team, which manages taxes for 6,000,000+ Agoda hotels and properties across 200+ countries.}
+  \resumeItem{Contributed to the tax database policy design and reworked the tax API's GraphQL update endpoints to follow it, so DevOps can trace every change. Also built alerts for policy-violating updates and access control for the hotel tax page.}
+  \resumeItem{Improved an internal fintech AI assistant by automating the migration of finance tables from MSSQL to StarRocks and adding an OpenMetadata fallback, so it can answer questions beyond its stored metadata. Also built a workflow that lets engineers auto-generate database metadata in Claude Code or Cursor.}
+\end{resumeitems}
+\resumeEntry{Intania Expo 111}{Feb 2025 -- Apr 2025}{Project Manager}{Next.js, PostgreSQL, Figma, \resumelink{https://github.com/esc-chula/intania-expo-2025}{Source}}
+\begin{resumeitems}
+  \resumeItem{Directed the development of the Intania Expo 111 website, serving 10,000+ users at Thailand's largest 3-day engineering fair at Chulalongkorn University and introducing high schoolers and parents to engineering programs and professors' innovations.}
+  \resumeItem{Engineered registration, interactive information, and real-time schedules, and optimized site performance for high traffic.}
+\end{resumeitems}
+\resumeEntry{Intania Job Fair 2024}{Oct 2024}{Frontend Developer}{Next.js, Vercel, Pandas}
+\begin{resumeitems}
+  \resumeItem{Contributed to the design and deployment of the Intania Job Fair 2024 website for 3,000+ engineering students, and built its searchable company listing and job filtering system.}
+\end{resumeitems}
+
+%----------AWARDS----------
+\section{Awards and Certificates}
+\resumeEntry{Super AI Engineer (Season 5)}{June 2025}{AI Association of Thailand (AIAT)}{}
+\begin{resumeitems}
+  \resumeItem{Secured three awards: 1st Runner-Up in Liver Fibrosis Severity Prediction, and 2nd Runner-Up in Bias Correction GSMaP Prediction and Cognitive Profiling Prediction.}
+  \resumeItem{Awarded 2nd Runner-Up at the Ethical Finance Hackathon 2025, a competition organized by AIAT and SCBx.}
+\end{resumeitems}
+\resumeEntry{Huawei Certified Cloud Developer Associate (HCCDA)}{Sep 2026}{HCCDA-Tech Essentials and HCCDA-AI}{}
+
+%----------PROJECTS----------
+\section{Projects}
+\resumeEntry{Traffy Fondue Report Classification}{Mar 2026}{Data Science and Data Engineering}{PyTorch, PyThaiNLP, PhayaThaiBERT, \resumelink{https://github.com/reisenx/2110446-DSDE-MIDTERM}{Source}}
+\begin{resumeitems}
+  \resumeItem{Built a Thai text-classification pipeline over 300,000+ Bangkok Traffy Fondue citizen reports, routing each report to one of 12 responsible government departments.}
+  \resumeItem{Cleaned the data with Pandas, regex and PyThaiNLP, split it with iterative stratification, and fine-tuned PhayaThaiBERT in PyTorch with threshold tuning for Macro F1.}
+\end{resumeitems}
+\resumeEntry{Long Overdue Debtor (LOD) Prediction Model}{Oct 2025}{AI hack Thailand 2025 Hackathon, Team Leader}{CatBoost, AutoGluon, NumPy, Pandas}
+\begin{resumeitems}
+  \resumeItem{Engineered and implemented a high-accuracy predictive model to identify Long Overdue Debtors (LOD).}
+  \resumeItem{Analyzed and feature-engineered a raw CSV dataset to optimize data for model training.}
+\end{resumeitems}
+% \resumeEntry{MINDsweeper: Indie game developed by Java}{Dec 2024}{Programming Methodology Course Project}{Java, JavaFX}
+% \begin{resumeitems}
+%   \resumeItem{Constructed a Java-based puzzle game utilizing OOP principles in Eclipse, and executed an interactive GUI with JavaFX.}
+% \end{resumeitems}
+% \resumeEntry{Computer Programming Course Guide}{Jan 2024 -- Apr 2024}{Personal Project}{GitHub}
+% \begin{resumeitems}
+%   \resumeItem{Created and maintained a comprehensive programming guide with code solutions on GitHub.}
+%   \resumeItem{Utilized by over 2,000 Chulalongkorn University freshmen, accumulating 100,000+ views per academic year.}
+% \end{resumeitems}
+
+%----------ACTIVITIES----------
+\section{Extracurricular Activities}
+\resumeEntry{Engineering Student Committee (ESC)}{May 2024 -- May 2025}{Chulalongkorn University, Academic Department Member}{}
+\begin{resumeitems}
+  \resumeItem{Collaborated closely with students and professors across 12 engineering departments to support around 5,000 undergraduates through 6 academic projects with 14,000+ participants in total, including Intania Expo 111 and Intania Job Fair 2024.}
+%   \resumeItem{Served as President of Get Ready, Freshy! 2024 and Vice President of Integration Bee 2025 (100--200 participants each).}
+%   \resumeItem{Coordinated the Intania Starter Kit 2024, a central academic Google Drive used by around 1,000 freshmen each year.}
+\end{resumeitems}
+\resumeEntry{Teaching Assistant (TA)}{Aug 2024 -- Present}{Chulalongkorn University, Computer Programming, Data Structure and Algorithm Course}{Python, C++}
+\begin{resumeitems}
+  \resumeItem{Assisted professors in their lectures on Python and C++ programming to 1,000+ engineering students, providing coding support and conceptual explanations. Also helped design grading rubrics and conduct examination assessments.}
+  \resumeItem{Provided individualized support to troubleshoot coding issues, enhancing problem-solving, teaching, and communication skills.}
+\end{resumeitems}
+% Draft, add back if space allows:
+% \resumeEntry{Pixelmath Academy}{Jun 2025 -- Present}{Instructor}{\resumelink{https://pixelmathschool.com/tutors/bloom}{Tutor page}}
+% \begin{resumeitems}
+%   \resumeItem{Teach 3 online courses (41+ hours of video): CU-ENT engineering-entrance prep, COMP.PROG Python for university, and CU-COMPAS Python.}
+% \end{resumeitems}
+% \resumeEntry{Fundamental Engineering 18\textsuperscript{th} Camp: Engineering Tutoring Camp}{Jul 2024 -- May 2025}{Academic Head, Core Team}{}
+% \begin{resumeitems}
+%   \resumeItem{Spearheaded mock exam creation, textbook development, and curriculum structuring for a 7-day tutoring program.}
+% \end{resumeitems}
+
+%----------SKILLS----------
+\section{Skills}
+\resumeSkill{Languages}{C, C++, Python, Java, SQL, JavaScript, TypeScript, Kotlin}
+\resumeSkill{ML and Data}{PyTorch, NumPy, Pandas, Matplotlib, Scikit-learn, OpenCV, PyThaiNLP, CatBoost, AutoGluon}
+\resumeSkill{Web Development}{React, Next.js, Node.js, TailwindCSS, GraphQL, .NET}
+\resumeSkill{Tools and Platforms}{Git, Docker, Kubernetes, MSSQL, PostgreSQL, Vercel, VS Code, Claude Code, Cursor}
+\resumeSkill{Spoken Languages}{Thai (Native), English (IELTS 7.5), Japanese (JLPT N5), German (Goethe-Zertifikat A1)}
+
+\end{document}

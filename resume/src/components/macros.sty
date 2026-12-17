@@ -1,0 +1,27 @@
+\ProvidesPackage{macros}[2026/10/21 Resume entry macros]
+
+% Bulleted list used under every entry
+\newenvironment{resumeitems}
+  {\begin{itemize}[leftmargin=0.18in,label={\textbullet},itemsep=0pt,topsep=1pt,parsep=0pt,partopsep=0pt]}
+  {\end{itemize}\vspace{2pt}}
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+
+% \resumeRow{left}{right}: left wraps, right keeps its natural width
+\newlength{\resumerightwidth}
+\newcommand{\resumeRow}[2]{%
+  \settowidth{\resumerightwidth}{#2}%
+  \noindent\parbox[t]{\dimexpr\linewidth-\resumerightwidth-1em}{\raggedright #1}%
+  \hfill\parbox[t]{\resumerightwidth}{\raggedleft #2}\par}
+
+% \resumeEntry{bold title}{date}{italic subtitle}{italic right (tech stack / GPA)}
+\newcommand{\resumeEntry}[4]{%
+  \resumeRow{\textbf{#1}}{#2}%
+  \if\relax\detokenize{#3#4}\relax\else
+    \resumeRow{\small\textit{#3}}{\small\textit{#4}}%
+  \fi}
+
+% \resumeSkill{label}{values}
+\newcommand{\resumeSkill}[2]{\noindent\textbf{#1:} #2\par}
+
+% \resumelink{url}{text}: underlined clickable link
+\newcommand{\resumelink}[2]{\href{#1}{\textcolor{blue}{\underline{#2}}}}
