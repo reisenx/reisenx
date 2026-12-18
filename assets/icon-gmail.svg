@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img">
-  <title>Email (Gmail)</title>
-  <rect width="256" height="256" rx="60" fill="#EA4335"/>
-  <path fill="#FFFFFF" transform="translate(46,66) scale(1.86)" d="M6 66h14V32L0 17v43c0 3.32 2.68 6 6 6zm62 0h14c3.32 0 6-2.68 6-6V17L68 32v34zM68 6v26l20-15V9c0-7.42-8.47-11.65-14.4-7.2L68 6zM20 32V6l24 18 24-18v26L44 50 20 32zM0 9v8l20 15V6l-5.6-4.2C8.47-2.65 0 1.58 0 9z"/>
-</svg>

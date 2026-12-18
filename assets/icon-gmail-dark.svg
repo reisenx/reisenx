@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img">
+  <title>Email (Gmail)</title>
+  <rect x="4" y="4" width="248" height="248" rx="58" fill="#161B22" stroke="#30363D" stroke-width="8"/>
+  <g transform="translate(44,65) scale(1.91)">
+    <path fill="#4285F4" d="M6 66h14V32L0 17v43c0 3.32 2.68 6 6 6z"/>
+    <path fill="#34A853" d="M68 66h14c3.32 0 6-2.68 6-6V17L68 32v34z"/>
+    <path fill="#FBBC04" d="M68 6v26l20-15V9c0-7.42-8.47-11.65-14.4-7.2L68 6z"/>
+    <path fill="#EA4335" d="M20 32V6l24 18 24-18v26L44 50 20 32z"/>
+    <path fill="#C5221F" d="M0 9v8l20 15V6l-5.6-4.2C8.47-2.65 0 1.58 0 9z"/>
+  </g>
+</svg>
