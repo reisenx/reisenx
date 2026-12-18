@@ -82,48 +82,66 @@ def patterned_maroon_svg(
     W: int, H: int, rx: int, title: str, parts: list[str], prefix: str
 ) -> str:
     defs = (
-        f'<defs>'
+        f"<defs>"
         f'<linearGradient id="{prefix}-bg" x1="0" y1="0" x2="0" y2="1">'
         f'<stop offset="0%" stop-color="{MAROON}"/>'
         f'<stop offset="100%" stop-color="{MAROON_DARK}"/>'
-        f'</linearGradient>'
+        f"</linearGradient>"
         f'<pattern id="{prefix}-pat" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">'
         f'<line x1="0" y1="0" x2="0" y2="36" stroke="{STRIPE}" stroke-width="2" stroke-opacity="0.42"/>'
-        f'</pattern>'
+        f"</pattern>"
         f'<clipPath id="{prefix}-clip"><rect width="{W}" height="{H}" rx="{rx}"/></clipPath>'
-        f'</defs>'
+        f"</defs>"
     )
     bg = (
         f'<g clip-path="url(#{prefix}-clip)">'
         f'<rect width="{W}" height="{H}" fill="url(#{prefix}-bg)"/>'
         f'<rect width="{W}" height="{H}" fill="url(#{prefix}-pat)"/>'
         f'{"".join(parts)}'
-        f'</g>'
+        f"</g>"
     )
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
         f'viewBox="0 0 {W} {H}" role="img"><title>{escape(title)}</title>'
-        f'{defs}{bg}</svg>\n'
+        f"{defs}{bg}</svg>\n"
     )
 
 
-def lines(font: Outliner, fill: str, x: float, rows: list[tuple[str, float, float]], max_w: float) -> list[str]:
+def lines(
+    font: Outliner,
+    fill: str,
+    x: float,
+    rows: list[tuple[str, float, float]],
+    max_w: float,
+) -> list[str]:
     out = []
     for text, y, size in rows:
-        assert x + font.width(text, size) < max_w, f"{text!r} too wide ({x + font.width(text, size):.1f} >= {max_w})"
+        assert (
+            x + font.width(text, size) < max_w
+        ), f"{text!r} too wide ({x + font.width(text, size):.1f} >= {max_w})"
         out.append(f'<path fill="{fill}" d="{font.path(text, x, y, size)}"/>')
     return out
 
 
 def banner(bold: Outliner, medium: Outliner) -> str:
     W, H, x = 1600, 680, 96
-    parts = lines(bold, WHITE, x, [("Worralop", 205, 146), ("Srichainont", 350, 146)], W - 72)
-    parts += lines(medium, BLUSH, x, [
-        ("Computer Engineering @ Chulalongkorn", 452, 58),
-        ("Ex-Agoda Software Engineer Intern · ML/AI", 524, 58),
-        ("Computer Programming & Math Instructor", 596, 58),
-    ], W - 72)
-    return patterned_maroon_svg(W, H, 24, "Worralop (Bloom) Srichainont", parts, "banner")
+    parts = lines(
+        bold, WHITE, x, [("Worralop", 191, 146), ("Srichainont", 336, 146)], W - 72
+    )
+    parts += lines(
+        medium,
+        BLUSH,
+        x,
+        [
+            ("Computer Engineering @ Chulalongkorn", 438, 58),
+            ("Ex-Agoda Software Engineer Intern · ML/AI", 510, 58),
+            ("Computer Programming & Math Instructor", 582, 58),
+        ],
+        W - 72,
+    )
+    return patterned_maroon_svg(
+        W, H, 24, "Worralop (Bloom) Srichainont", parts, "banner"
+    )
 
 
 def work_card_svg(
@@ -135,13 +153,16 @@ def work_card_svg(
     org: str,
     focus_y: float,
     prefix: str,
+    linked: bool = False,
 ) -> str:
     W, PH, SH = 600, 330, 100
     H = PH + SH
     img = Image.open(ASSETS / photo).convert("RGB")
     tw, th = W * 2, PH * 2
     scale = max(tw / img.width, th / img.height)
-    img = img.resize((round(img.width * scale), round(img.height * scale)), Image.LANCZOS)
+    img = img.resize(
+        (round(img.width * scale), round(img.height * scale)), Image.LANCZOS
+    )
     top = min(max(round(img.height * focus_y - th / 2), 0), img.height - th)
     left = (img.width - tw) // 2
     img = img.crop((left, top, left + tw, top + th))
@@ -150,8 +171,16 @@ def work_card_svg(
     img.save(buf, "JPEG", quality=84, optimize=True)
     b64 = base64.b64encode(buf.getvalue()).decode("ascii")
 
-    text_parts = lines(semibold_or_bold, WHITE, 28, [(role, PH + 43, 25)], W - 28)
+    text_parts = lines(
+        semibold_or_bold, WHITE, 28, [(role, PH + 43, 25)], W - (56 if linked else 28)
+    )
     text_parts += lines(medium, BLUSH, 28, [(org, PH + 75, 19.5)], W - 28)
+    if linked:
+        text_parts.append(
+            f'<g stroke="{BLUSH}" stroke-width="2.4" stroke-linecap="round" '
+            f'stroke-linejoin="round" fill="none" opacity="0.88">'
+            f'<path d="M557 357h13v13"/><path d="M556 371L570 357"/></g>'
+        )
 
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
@@ -161,29 +190,66 @@ def work_card_svg(
         f'<image href="data:image/jpeg;base64,{b64}" x="0" y="0" width="{W}" height="{PH}" preserveAspectRatio="xMidYMid slice"/>'
         f'<rect x="0" y="{PH}" width="{W}" height="{SH}" fill="{MAROON}"/>'
         f'{"".join(text_parts)}'
-        f'</g>'
+        f"</g>"
         f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="17" fill="none" stroke="{MAROON}" stroke-width="2"/>'
-        f'</svg>\n'
+        f"</svg>\n"
     )
 
 
-def teaching_cards(bold: Outliner, semibold: Outliner, medium: Outliner) -> tuple[str, str]:
+def teaching_cards(
+    bold: Outliner, semibold: Outliner, medium: Outliner
+) -> tuple[str, str]:
     W, H, x = 600, 220, 32
-    p1 = lines(bold, WHITE, x, [("2110101 Computer Programming", 66, 32)], W - 28)
-    p1 += lines(semibold, BLUSH, x, [("150,000+ views · Python · Chula's top study hub", 112, 20.5)], W - 28)
-    p1 += lines(medium, BLUSH, x, [
-        ("Notes, problem lists, and exam solutions", 156, 18.5),
-        ("for Chula engineering freshmen", 184, 18.5),
-    ], W - 28)
-    s1 = patterned_maroon_svg(W, H, 18, "2110101 Computer Programming study repository", p1, "c2110101")
+    link_cue = (
+        f'<g stroke="{BLUSH}" stroke-width="2.5" stroke-linecap="round" '
+        f'stroke-linejoin="round" fill="none" opacity="0.85">'
+        f'<path d="M554 43h14v14"/><path d="M554 57L568 43"/></g>'
+    )
+    p1 = lines(bold, WHITE, x, [("2110101 Computer Programming", 66, 31)], W - 64)
+    p1 += lines(
+        semibold,
+        BLUSH,
+        x,
+        [("150,000+ views · Python · Chula's top study hub", 112, 20.5)],
+        W - 28,
+    )
+    p1 += lines(
+        medium,
+        BLUSH,
+        x,
+        [
+            ("Notes, problem lists, and exam solutions", 156, 18.5),
+            ("for Chula engineering freshmen", 184, 18.5),
+        ],
+        W - 28,
+    )
+    p1.append(link_cue)
+    s1 = patterned_maroon_svg(
+        W, H, 18, "2110101 Computer Programming study repository", p1, "c2110101"
+    )
 
-    p2 = lines(bold, WHITE, x, [("Pixelmath & Chula TA", 66, 32)], W - 28)
-    p2 += lines(semibold, BLUSH, x, [("4+ years experience · 1,000+ students", 112, 21.5)], W - 28)
-    p2 += lines(medium, BLUSH, x, [
-        ("Math, Python, C++, and university", 156, 18.5),
-        ("entrance exam preparation", 184, 18.5),
-    ], W - 28)
-    s2 = patterned_maroon_svg(W, H, 18, "Pixelmath Education and Chula Engineering TA", p2, "cteach")
+    p2 = lines(bold, WHITE, x, [("Pixelmath & Chula TA", 66, 31)], W - 64)
+    p2 += lines(
+        semibold,
+        BLUSH,
+        x,
+        [("4+ years experience · 1,000+ students", 112, 21.5)],
+        W - 28,
+    )
+    p2 += lines(
+        medium,
+        BLUSH,
+        x,
+        [
+            ("Math, Python, C++, and university", 156, 18.5),
+            ("entrance exam preparation", 184, 18.5),
+        ],
+        W - 28,
+    )
+    p2.append(link_cue)
+    s2 = patterned_maroon_svg(
+        W, H, 18, "Pixelmath Education and Chula Engineering TA", p2, "cteach"
+    )
     return s1, s2
 
 
@@ -213,7 +279,7 @@ def pill_svg(
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" '
         f'viewBox="0 0 {W} {height}" role="img">'
-        f'<title>{escape(title or label)}</title>'
+        f"<title>{escape(title or label)}</title>"
         f'{border}<path fill="{text_fill}" d="{d}"/></svg>\n'
     )
 
@@ -221,26 +287,44 @@ def pill_svg(
 def build_ctas(bold: Outliner, semibold: Outliner) -> None:
     (ASSETS / "cta-resume.svg").write_text(
         pill_svg(
-            "Resume (PDF)", bold,
-            height=38, rx=10, font_size=15, pad_x=18,
-            fill=MAROON, stroke=None, text_fill=WHITE,
+            "Resume (PDF)",
+            bold,
+            height=36,
+            rx=18,
+            font_size=14,
+            pad_x=14,
+            fill=MAROON,
+            stroke=None,
+            text_fill=WHITE,
         ),
         encoding="utf-8",
     )
     for slug, label in [("linkedin", "LinkedIn"), ("email", "Email")]:
         (ASSETS / f"cta-{slug}-light.svg").write_text(
             pill_svg(
-                label, semibold,
-                height=38, rx=10, font_size=15, pad_x=16,
-                fill=BLUSH_SURFACE, stroke=MAROON, text_fill=MAROON,
+                label,
+                semibold,
+                height=36,
+                rx=18,
+                font_size=14,
+                pad_x=13,
+                fill=BLUSH_SURFACE,
+                stroke=MAROON,
+                text_fill=MAROON,
             ),
             encoding="utf-8",
         )
         (ASSETS / f"cta-{slug}-dark.svg").write_text(
             pill_svg(
-                label, semibold,
-                height=38, rx=10, font_size=15, pad_x=16,
-                fill=DARK_SURFACE, stroke=ROSE_DARK, text_fill=ROSE_DARK,
+                label,
+                semibold,
+                height=36,
+                rx=18,
+                font_size=14,
+                pad_x=13,
+                fill=DARK_SURFACE,
+                stroke=ROSE_DARK,
+                text_fill=ROSE_DARK,
             ),
             encoding="utf-8",
         )
@@ -259,9 +343,15 @@ def build_badges(semibold: Outliner, bold: Outliner) -> None:
     for slug, label in emphasized_skills:
         (BADGES / f"skill-{slug}.svg").write_text(
             pill_svg(
-                label, bold,
-                height=30, rx=8, font_size=13.5, pad_x=13,
-                fill=MAROON, stroke=None, text_fill=WHITE,
+                label,
+                bold,
+                height=30,
+                rx=8,
+                font_size=13.5,
+                pad_x=13,
+                fill=MAROON,
+                stroke=None,
+                text_fill=WHITE,
             ),
             encoding="utf-8",
         )
@@ -287,17 +377,29 @@ def build_badges(semibold: Outliner, bold: Outliner) -> None:
     for slug, label in secondary_skills:
         (BADGES / f"skill-{slug}-light.svg").write_text(
             pill_svg(
-                label, semibold,
-                height=30, rx=8, font_size=13.5, pad_x=12,
-                fill=BLUSH_SURFACE, stroke=BLUSH_BORDER, text_fill=MAROON,
+                label,
+                semibold,
+                height=30,
+                rx=8,
+                font_size=13.5,
+                pad_x=12,
+                fill=BLUSH_SURFACE,
+                stroke=BLUSH_BORDER,
+                text_fill=MAROON,
             ),
             encoding="utf-8",
         )
         (BADGES / f"skill-{slug}-dark.svg").write_text(
             pill_svg(
-                label, semibold,
-                height=30, rx=8, font_size=13.5, pad_x=12,
-                fill=DARK_SURFACE, stroke=DARK_BORDER, text_fill=ROSE_DARK,
+                label,
+                semibold,
+                height=30,
+                rx=8,
+                font_size=13.5,
+                pad_x=12,
+                fill=DARK_SURFACE,
+                stroke=DARK_BORDER,
+                text_fill=ROSE_DARK,
             ),
             encoding="utf-8",
         )
@@ -308,9 +410,15 @@ def build_badges(semibold: Outliner, bold: Outliner) -> None:
     ]:
         (BADGES / f"{slug}.svg").write_text(
             pill_svg(
-                label, bold,
-                height=30, rx=8, font_size=13.5, pad_x=13,
-                fill=MAROON, stroke=None, text_fill=WHITE,
+                label,
+                bold,
+                height=30,
+                rx=8,
+                font_size=13.5,
+                pad_x=13,
+                fill=MAROON,
+                stroke=None,
+                text_fill=WHITE,
             ),
             encoding="utf-8",
         )
@@ -321,17 +429,29 @@ def build_badges(semibold: Outliner, bold: Outliner) -> None:
     ]:
         (BADGES / f"{slug}-light.svg").write_text(
             pill_svg(
-                label, semibold,
-                height=30, rx=8, font_size=13.5, pad_x=12,
-                fill=BLUSH_SURFACE, stroke=BLUSH_BORDER, text_fill=MAROON,
+                label,
+                semibold,
+                height=30,
+                rx=8,
+                font_size=13.5,
+                pad_x=12,
+                fill=BLUSH_SURFACE,
+                stroke=BLUSH_BORDER,
+                text_fill=MAROON,
             ),
             encoding="utf-8",
         )
         (BADGES / f"{slug}-dark.svg").write_text(
             pill_svg(
-                label, semibold,
-                height=30, rx=8, font_size=13.5, pad_x=12,
-                fill=DARK_SURFACE, stroke=DARK_BORDER, text_fill=ROSE_DARK,
+                label,
+                semibold,
+                height=30,
+                rx=8,
+                font_size=13.5,
+                pad_x=12,
+                fill=DARK_SURFACE,
+                stroke=DARK_BORDER,
+                text_fill=ROSE_DARK,
             ),
             encoding="utf-8",
         )
@@ -340,7 +460,7 @@ def build_badges(semibold: Outliner, bold: Outliner) -> None:
 def icon_gmail_4color(fill: str, stroke: str) -> str:
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img">\n'
-        '  <title>Email (Gmail)</title>\n'
+        "  <title>Email (Gmail)</title>\n"
         f'  <rect x="4" y="4" width="248" height="248" rx="58" fill="{fill}" stroke="{stroke}" stroke-width="8"/>\n'
         '  <g transform="translate(44,65) scale(1.91)">\n'
         '    <path fill="#4285F4" d="M6 66h14V32L0 17v43c0 3.32 2.68 6 6 6z"/>\n'
@@ -348,8 +468,8 @@ def icon_gmail_4color(fill: str, stroke: str) -> str:
         '    <path fill="#FBBC04" d="M68 6v26l20-15V9c0-7.42-8.47-11.65-14.4-7.2L68 6z"/>\n'
         '    <path fill="#EA4335" d="M20 32V6l24 18 24-18v26L44 50 20 32z"/>\n'
         '    <path fill="#C5221F" d="M0 9v8l20 15V6l-5.6-4.2C8.47-2.65 0 1.58 0 9z"/>\n'
-        '  </g>\n'
-        '</svg>\n'
+        "  </g>\n"
+        "</svg>\n"
     )
 
 
@@ -362,21 +482,29 @@ if __name__ == "__main__":
     (ASSETS / "banner.svg").write_text(banner(bold, medium), encoding="utf-8")
     (ASSETS / "card-agoda.svg").write_text(
         work_card_svg(
-            card_bold, medium, "agoda-intern.jpg",
+            card_bold,
+            medium,
+            "agoda-intern.jpg",
             "Backend Software Engineer Intern at Agoda",
             "Backend Software Engineer Intern",
             "Agoda · Tax Core · May to Sep 2026",
-            0.42, "agoda",
+            0.42,
+            "agoda",
+            linked=True,
         ),
         encoding="utf-8",
     )
     (ASSETS / "card-singsamut.svg").write_text(
         work_card_svg(
-            card_bold, medium, "school-teaching.jpg",
+            card_bold,
+            medium,
+            "school-teaching.jpg",
             "Guest Math Instructor at Singsamut School",
             "Guest Math Instructor",
             "Singsamut School · Dec 2026",
-            0.45, "singsamut",
+            0.45,
+            "singsamut",
+            linked=False,
         ),
         encoding="utf-8",
     )
@@ -385,9 +513,26 @@ if __name__ == "__main__":
     (ASSETS / "card-teaching.svg").write_text(cteacht, encoding="utf-8")
     build_ctas(bold, semibold)
     build_badges(semibold, bold)
-    (ASSETS / "icon-gmail-light.svg").write_text(icon_gmail_4color(WHITE, LIGHT_TILE_BORDER), encoding="utf-8")
-    (ASSETS / "icon-gmail-dark.svg").write_text(icon_gmail_4color(DARK_SURFACE, DARK_TILE_BORDER), encoding="utf-8")
+    (ASSETS / "icon-gmail-light.svg").write_text(
+        icon_gmail_4color(WHITE, LIGHT_TILE_BORDER), encoding="utf-8"
+    )
+    (ASSETS / "icon-gmail-dark.svg").write_text(
+        icon_gmail_4color(DARK_SURFACE, DARK_TILE_BORDER), encoding="utf-8"
+    )
 
-    for f in ("banner.svg", "card-agoda.svg", "card-singsamut.svg", "card-2110101.svg", "card-teaching.svg", "icon-gmail-light.svg", "icon-gmail-dark.svg"):
+    for f in (
+        "banner.svg",
+        "card-agoda.svg",
+        "card-singsamut.svg",
+        "card-2110101.svg",
+        "card-teaching.svg",
+        "icon-gmail-light.svg",
+        "icon-gmail-dark.svg",
+    ):
         print(f, (ASSETS / f).stat().st_size // 1024, "KB")
-    print("CTAs:", len(list(ASSETS.glob("cta-*.svg"))), "Badges:", len(list(BADGES.glob("*.svg"))))
+    print(
+        "CTAs:",
+        len(list(ASSETS.glob("cta-*.svg"))),
+        "Badges:",
+        len(list(BADGES.glob("*.svg"))),
+    )
