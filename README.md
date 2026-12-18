@@ -1,40 +1,57 @@
 <img src="assets/banner.svg" width="100%" alt="Worralop (Bloom) Srichainont: Computer Engineering at Chulalongkorn, ex-Agoda SWE intern, ML/AI, CS and math instructor" />
 
-I'm **Worralop Srichainont**, but most people call me **Bloom**. I study Computer Engineering at Chulalongkorn University in Bangkok, and I spent 2026 as a backend software engineer intern at Agoda. I work on machine learning, AI and data science, and I teach computer programming and math, both as a TA at Chula Engineering and as a tutor.
+I'm **Worralop Srichainont**, but most people call me **Bloom**. I study Computer Engineering at Chulalongkorn University in Bangkok, Thailand. I recently finished a backend software engineering internship at Agoda. I work on machine learning, AI and data science, and I teach computer programming and mathematics, both as a TA at Chula Engineering and as a tutor.
+
+<div align="center">
 
 **[Resume (PDF)](https://drive.google.com/file/d/1sG1Pn5SNav6dfWGz7R86EPNJAJViL1_a/view?usp=sharing)** · [LinkedIn](https://www.linkedin.com/in/worralop-sric/) · [Email](mailto:worralop.sric@gmail.com)
 
-## Experience
+</div>
+
+# Work Experience
 
 <p>
   <a href="https://github.com/reisenx/2100301-ENGINEERING-PRACTICE"><img src="assets/card-agoda.jpg" width="390" alt="Bloom speaking into a microphone at an Agoda intern session. Backend Software Engineer Intern at Agoda, Tax Core team, May to September 2026: Kotlin, GraphQL, SQL and .NET on the tax platform for 6,000,000+ properties in 200+ countries." /></a>
   <a href="https://pixelmathschool.com/tutors/bloom"><img src="assets/card-singsamut.jpg" width="390" alt="Bloom pointing at a domain and range problem on a projected slide. Guest Math Instructor at Singsamut School: a 6-hour intensive A-Level Math 1 lecture for grade 12 students on 9 December 2026." /></a>
 </p>
 
-The Agoda photo links to my internship report, and the Singsamut photo to my tutor profile.
+Click on the card to see more details.
 
 <details>
-<summary>Experience details: Agoda internship and Singsamut lecture</summary>
+<summary>Work experience details</summary>
 
-**Backend Software Engineer Intern, Agoda** (Tax Core team, Bangkok, May to September 2026). Tax Core manages taxes for more than 6,000,000 properties in over 200 countries. I worked on tax database policy design, GraphQL query and update endpoints for the tax-settings system with tests and code review, alerts for policy-violating updates, and access control for the hotel tax admin page. I also migrated finance and tax tables into the data lake, added a fallback metadata lookup to an internal finance AI assistant, and documented a workflow that auto-generates table and column descriptions. Stack: Kotlin, GraphQL, SQL, .NET, Docker, Kubernetes, GitLab. The internship report is in [2100301-ENGINEERING-PRACTICE](https://github.com/reisenx/2100301-ENGINEERING-PRACTICE).
+**Backend Software Engineer Intern, Agoda** (May – September 2026).
 
-**Guest Math Instructor, Singsamut School** (9 December 2026). The school invited me to teach its intensive tutoring program for grade 12 students. I gave a 6-hour lecture on A-Level Math 1, the Thai university entrance math exam.
+- I worked on the Tax Core team at the One Bangkok office. The team manages taxes for more than 6,000,000 properties in over 200 countries.
+- I worked on tax database policy design, GraphQL query and update endpoints for the tax-settings system with tests and code review, alerts for policy-violating updates, and access control for the hotel tax admin page.
+- I also migrated finance and tax tables into the data lake, added a fallback metadata lookup to an internal finance AI assistant, and documented a workflow that auto-generates table and column descriptions.
+- **Tech Stack**: Kotlin, GraphQL, SQL, .NET, Docker, Kubernetes, GitLab.
+- The internship report is in [2100301-ENGINEERING-PRACTICE](https://github.com/reisenx/2100301-ENGINEERING-PRACTICE).
+
+**Guest Math Instructor, Singsamut School** (December 2026).
+
+- The school invited me as a guest instructor to give a math lecture to grade 12 students in its Mini English Program (MEP).
+- I gave an intensive 6-hour lecture to prepare them for the A-Level Math 1 university entrance exam.
 
 </details>
 
-## Teaching
+# Teaching
 
-<a href="https://github.com/reisenx/2110101-COMP-PROG"><img src="assets/card-2110101.svg" width="390" alt="2110101 Computer Programming: Python course notes in Thai for every Chula Engineering freshman" /></a>
+## Teaching Experience
 
-- **4+ years** of tutoring in math, computer programming and chemistry
-- Instructor at [Pixelmath Education](https://pixelmathschool.com), teaching Python and university entrance prep ([my tutor profile](https://pixelmathschool.com/tutors/bloom))
-- Teaching assistant at Chula Engineering for **8 semesters** across 5 courses, supporting **1,000+ students**
+Besides tech, I really enjoy teaching, whether as a tutor, a university teaching assistant, or just helping a friend for free. Here is my teaching experience.
 
-I write the study repositories that Chula Engineering students use for their courses:
+- **More than 4 years** of experience in teaching mathematics, computer programming, and chemistry.
+- **Instructor at** [**Pixelmath Education**](https://pixelmathschool.com), teaching Python and university entrance exam preparation online courses.
+- **Teaching assistant (TA)** at Chula Engineering for **5 semesters** across 5 engineering courses, supporting **more than 1,000 students** in total.
 
-- [2110101 Computer Programming](https://github.com/reisenx/2110101-COMP-PROG), 69 stars: the Python course every Chula engineering freshman takes, in Thai
-- [2110263 Digital Computer Logic Lab I](https://github.com/reisenx/2110263-DIG-LOGIC-LAB-I), 19 stars
-- [2110211 Introduction to Data Structures](https://github.com/reisenx/2110211-INTRO-DATA-STRUCT), 17 stars
+## Academic Resources
+
+Sharing knowledge has always been my passion. I wrote several study repositories while studying computer engineering at Chulalongkorn University. Here are my best ones.
+
+- [**2110101 COMPUTER PROGRAMMING**](https://github.com/reisenx/2110101-COMP-PROG): Comprehensive guide for basic Python programming. Suitable for all Chula engineering students and my best study repository of all time.
+- [**2110263 DIGITAL COMPUTER LOGIC LAB I**](https://github.com/reisenx/2110263-DIG-LOGIC-LAB-I): Step-by-step guide on digital circuit labs. Suitable for all second-year computer engineering students at Chula.
+- [**2110211 INTRODUCTION TO DATA STRUCTURES**](https://github.com/reisenx/2110211-INTRO-DATA-STRUCT): Detailed solutions to data structure programming problems in C++. Suitable for all second-year computer engineering students at Chula.
 
 <details>
 <summary>All course repositories and TA history</summary>
@@ -70,30 +87,33 @@ I write the study repositories that Chula Engineering students use for their cou
 
 </details>
 
-## Projects
+# Projects
 
-**Competitions**
+## Competitions
 
-- Super AI Engineer Season 5 (2025): **1st runner-up**, Liver Fibrosis Severity Prediction
-- Super AI Engineer Season 5 (2025): **2nd runner-up**, Bias Correction GSMaP Prediction
-- Super AI Engineer Season 5 (2025): **2nd runner-up**, Cognitive Profiling Prediction
-- Ethical Finance Hackathon 2025: **2nd runner-up**
+[**Super AI Engineer Season 5 (2025)**](https://superai.aiat.or.th/2024/)
 
-**Machine learning and AI**
+- **1st runner-up**, Liver Fibrosis Severity Prediction
+- **2nd runner-up**, Bias Correction GSMaP Prediction
+- **2nd runner-up**, Cognitive Profiling Prediction
 
-- [Traffy Fondue report classification](https://github.com/reisenx/2110446-DSDE-MIDTERM): routes 300,000+ Bangkok citizen complaints to 12 government departments with a fine-tuned PhayaThaiBERT model (PyTorch, PyThaiNLP)
-- [Thailand Election 2026 OCR](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT): reading election result documents with OCR
-- [Othello AI](https://github.com/reisenx/2110477-AI-FINAL-PROJECT): five agents from greedy to Minimax, Alpha-Beta and MCTS, plus a playable pygame build
-- [AI-generated music detection](https://youtu.be/KV_gNYmv_i8): a ConvNeXt spectrogram classifier. Noise augmentation fixed a shortcut-learning problem and reached ROC-AUC 0.85 on an external test set. I was the data engineer on a team of 6.
+[**Ethical Finance Hackathon 2025**](https://www.globalforumethicsai.com/side-events/international-online-hackathon-2025-financial-analysis-agent-with-explainable-ai): **2nd runner-up**, Financial Analysis Agent.
 
-**Software engineering**
+## Machine Learning and AI
 
-- [Intania Expo 111](https://github.com/esc-chula/intania-expo-2025) ([live site](https://expo.intania.org/)): project manager for the Chula Engineering open house website with 10,000+ users. I owned deployment and releases (Next.js, Prisma, PostgreSQL, Docker).
-- [iCanteen](https://github.com/OmsinKrissada/icanteen-game): a Godot game. I built the main menu, level select, progress saving, inventory and tutorial.
-- [Pawradise Inn](https://github.com/Pawradise-Inn/pawradise-inn): a pet hotel booking app. I built the staff pages and Playwright end-to-end tests (React, Express, Prisma).
+- [**Traffy Fondue report classification**](https://github.com/reisenx/2110446-DSDE-MIDTERM): routes 300,000+ Bangkok citizen complaints to 12 government departments with a fine-tuned PhayaThaiBERT model (PyTorch, PyThaiNLP).
+- [**Thailand Election 2026 OCR**](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT): reads Thailand's 2026 national election result documents with OCR and analyzes the results.
+- [**Othello AI**](https://github.com/reisenx/2110477-AI-FINAL-PROJECT): compares game-playing algorithms (greedy, Minimax, Alpha-Beta, MCTS), plus a playable Othello game built with `pygame`.
+- [**AI-generated music detection**](https://youtu.be/KV_gNYmv_i8): a ConvNeXt spectrogram classifier. Noise augmentation fixed a shortcut-learning problem and reached ROC-AUC 0.85 on an external test set.
+
+## Software Engineering
+
+- [**Intania Expo 111**](https://github.com/esc-chula/intania-expo-2025) ([website](https://expo.intania.org/)): Chula Engineering open house fair website in 2025. The website serves more than 10,000 users and is used for fair registration, activity booking, and browsing fair information. I was the project manager responsible for team recruitment, project planning, and product deployment.
+- [**iCanteen Game**](https://github.com/OmsinKrissada/icanteen-game): a Godot game where you play as an engineering student trying to buy food before a pigeon steals it in the canteen.
+- [**Pawradise Inn**](https://github.com/Pawradise-Inn/pawradise-inn): a pet hotel booking app. I built the staff pages and Playwright end-to-end tests.
 
 <details>
-<summary>More projects and student committee work</summary>
+<summary>More projects and extracurricular work</summary>
 
 - **Long Overdue Debtor prediction**, AI Hack Thailand 2025 (team leader, team of 5): predicted which loan applicants become long-overdue debtors from a messy 42-column dataset. Built the cleaning and feature pipeline and blended CatBoost, LightGBM and logistic regression with pseudo-labeling, plus an AutoGluon baseline.
 - **AI-generated music detection**, 2110573 Pattern Recognition: built a 10,000-clip dataset (MusicCaps vs Suno and SONICS), 10-second clips at 44.1 kHz. Added MP3 compression, MUSAN noise and shuffling augmentation, which raised external-set accuracy from 60% to 77% and ROC-AUC from 0.76 to 0.85. Compared against AASIST, RawNet2 and ViT baselines.
@@ -115,7 +135,7 @@ I write the study repositories that Chula Engineering students use for their cou
 
 </details>
 
-## Skills
+# Skills
 
 <table>
   <tr><td>Languages</td><td><img src="https://skillicons.dev/icons?i=python,cpp,java,kotlin,ts" height="40" alt="Python, C++, Java, Kotlin, TypeScript" /></td></tr>
@@ -123,6 +143,8 @@ I write the study repositories that Chula Engineering students use for their cou
   <tr><td>ML and data</td><td><img src="https://skillicons.dev/icons?i=pytorch,sklearn" height="40" alt="PyTorch, scikit-learn" /></td></tr>
   <tr><td>Tools</td><td><img src="https://skillicons.dev/icons?i=git,docker,kubernetes,postgres" height="40" alt="Git, Docker, Kubernetes, PostgreSQL" /></td></tr>
 </table>
+
+**Spoken Languages**
 
 ![Thai: native](https://img.shields.io/badge/Thai-native-8B2332?labelColor=5A111C) ![English: IELTS 7.5](https://img.shields.io/badge/English-IELTS_7.5-8B2332?labelColor=5A111C) ![Japanese: JLPT N5](https://img.shields.io/badge/Japanese-JLPT_N5-8B2332?labelColor=5A111C) ![German: Goethe A1](https://img.shields.io/badge/German-Goethe_A1-8B2332?labelColor=5A111C)
 
@@ -143,16 +165,16 @@ I write the study repositories that Chula Engineering students use for their cou
 
 </details>
 
-## Contact
+# Contact
 
 [LinkedIn](https://www.linkedin.com/in/worralop-sric/) · [Email (worralop.sric@gmail.com)](mailto:worralop.sric@gmail.com) · [Discord](https://discord.com/users/503848454771179531) · [Instagram](https://www.instagram.com/bloom.wrls/)
 
 <details>
-<summary>Thai summary</summary>
+<summary>Thai version</summary>
 
-**วรลภย์ ศรีชัยนนท์ (พี่บลูม)** นิสิตวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย อดีตนักศึกษาฝึกงานตำแหน่ง Backend Software Engineer ที่ Agoda (ทีม Tax Core ปี 2026) สนใจด้าน Machine Learning, AI และ Data Science
+**วรลภย์ ศรีชัยนนท์ (บลูม)** เป็นนิสิตวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย อดีตนักศึกษาฝึกงานตำแหน่ง Backend Software Engineer ที่ Agoda บลูมมีความสนใจด้าน Machine Learning, AI และ Data Science เป็นพิเศษ
 
-ด้านการสอน เป็นผู้ช่วยสอน (TA) วิชา 2110101 Computer Programming และวิชาอื่น ๆ ของคณะวิศวะ จุฬาฯ เป็นติวเตอร์สอนคณิตศาสตร์ คอมพิวเตอร์ และเคมีมากกว่า 4 ปี เป็นผู้สอนที่ Pixelmath Education (คอร์ส COMPAS, Python, CU-ENT) เป็นวิทยากรพิเศษวิชาคณิตศาสตร์ A-Level ที่โรงเรียนสิงห์สมุทร และเป็นหัวหน้าฝ่ายวิชาการค่าย FE Camp ครั้งที่ 18
+ด้านการสอน บลูมทำงานเป็นผู้ช่วยสอน (TA) ในวิชา 2110101 Computer Programming และวิชาอื่น ๆ ของคณะวิศวะ จุฬาฯ กว่า 5 วิชา และทำงานเป็นติวเตอร์ส่วนตัวในวิชาคณิตศาสตร์ คอมพิวเตอร์ และเคมีแก่นักเรียนมัธยมมามากกว่า 4 ปี และยังเปิดคอร์สออนไลน์ที่ Pixelmath Education ในวิชา Computer Programming ของคณะวิศวะ จุฬาฯ ติวเพื่อเตรียมสอบ CU-ENT และ COMPAS PY-1 ของคณะวิศวะ จุฬาฯ และยังได้รับเชิญเป็นวิทยากรพิเศษให้ติวคณิตศาสตร์อย่างเข้มข้นเพื่อเตรียมความพร้อมสู่การสอบ A-Level คณิตศาสตร์ 1 ที่โรงเรียนสิงห์สมุทร จังหวัดชลบุรี นอกจากนี้ยังเป็นประธานฝ่ายวิชาการค่าย FE Camp ครั้งที่ 18 ซึ่งเป็นค่ายติวสอบเข้ามหาลัยที่ใหญ่ที่สุดของคณะวิศวะ จุฬาฯ อีกด้วย
 
 เป็นเจ้าของ repository สรุปเนื้อหาวิชาของภาควิชาวิศวกรรมคอมพิวเตอร์ จุฬาฯ ที่รุ่นน้องใช้อ่านสอบ เช่น 2110101 Computer Programming, 2110263 Digital Logic Lab และ 2110211 Data Structures
 
