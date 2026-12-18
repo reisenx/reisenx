@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Worralop (Bloom) Srichainont: Computer Engineering at Chulalongkorn, ex-Agoda SWE intern, ML/AI, CS and math instructor" />
+<img src="assets/banner.svg" width="100%" alt="Worralop (Bloom) Srichainont: Computer Engineering at Chulalongkorn, ex-Agoda Software Engineer intern, ML/AI, Computer Programming and math instructor" />
 
 I'm **Worralop Srichainont**, but most people call me **Bloom**. I study Computer Engineering at Chulalongkorn University in Bangkok, Thailand. I recently finished a backend software engineering internship at Agoda. I work on machine learning, AI and data science, and I teach computer programming and mathematics, both as a TA at Chula Engineering and as a tutor.
 
