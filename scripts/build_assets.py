@@ -86,8 +86,8 @@ def banner(bold: Outliner, medium: Outliner) -> str:
     parts = lines(bold, WHITE, x, [("Worralop", 200, 150), ("Srichainont", 350, 150)], W - 60)
     parts += lines(medium, BLUSH, x, [
         ("Computer Engineering @ Chulalongkorn", 450, 54),
-        ("Ex-Agoda SWE Intern · ML/AI", 520, 54),
-        ("CS & Math Instructor", 590, 54),
+        ("Ex-Agoda Software Engineer Intern · ML/AI", 520, 54),
+        ("Computer Programming & Math Instructor", 590, 54),
     ], W - 60)
     return svg(W, H, "Worralop (Bloom) Srichainont", parts)
 
@@ -119,8 +119,15 @@ def card(photo: str, out: str, role: str, org: str, focus_y: float) -> None:
     f_role.set_variation_by_axes([700])
     f_org = ImageFont.truetype(FONT, 22)
     f_org.set_variation_by_axes([500])
-    draw.text((28, PH + 20), role, font=f_role, fill=WHITE)
-    draw.text((28, PH + 58), org, font=f_org, fill=BLUSH)
+    r_top, r_bot = f_role.getbbox("H")[1], f_role.getbbox("H")[3]
+    o_top, o_bot = f_org.getbbox("H")[1], f_org.getbbox("H")[3]
+    gap = 14
+    block_h = (r_bot - r_top) + gap + (o_bot - o_top)
+    top_margin = (SH - block_h) / 2 - 2
+    y_role = round(PH + top_margin - r_top)
+    y_org = round(PH + top_margin + (r_bot - r_top) + gap - o_top)
+    draw.text((28, y_role), role, font=f_role, fill=WHITE)
+    draw.text((28, y_org), org, font=f_org, fill=BLUSH)
     assert draw.textlength(role, font=f_role) < W - 56, f"{role!r} too wide"
     canvas.save(ASSETS / out, "JPEG", quality=82, optimize=True, progressive=True)
 
