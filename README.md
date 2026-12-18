@@ -1,15 +1,14 @@
 <a id="top"></a>
-<img src="assets/banner.svg" width="100%" alt="Worralop (Bloom) Srichainont: Computer Engineering at Chulalongkorn, ex-Agoda Software Engineer intern, ML/AI, Computer Programming and math instructor" />
+<img src="assets/banner.svg" width="100%" alt="Worralop (Bloom) Srichainont: Computer Engineering at Chulalongkorn, former Agoda Backend Software Engineer intern, ML/AI, Computer Programming and math instructor" />
 
-I'm **Worralop Srichainont**, though most people call me **Bloom**.
-I study Computer Engineering at Chulalongkorn University in Bangkok (class of 2027),
-and I finished a backend software engineering internship at Agoda from May to September 2026.
+I'm **Worralop Srichainont**, though most people call me **Bloom**. I study Computer Engineering at Chulalongkorn University (class of 2027) and finished a backend software engineering internship at Agoda from May to September 2026.
+
 I work on machine learning, AI, and data science, and I teach programming and math as a Chula TA and tutor.
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1sG1Pn5SNav6dfWGz7R86EPNJAJViL1_a/view?usp=sharing"><img src="assets/cta-resume.svg" height="38" alt="Resume (PDF)" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/worralop-sric/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-linkedin-dark.svg" /><img src="assets/cta-linkedin-light.svg" height="38" alt="LinkedIn" /></picture></a>&nbsp;&nbsp;
-  <a href="mailto:worralop.sric@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-email-dark.svg" /><img src="assets/cta-email-light.svg" height="38" alt="Email" /></picture></a>
+  <a href="https://drive.google.com/file/d/1sG1Pn5SNav6dfWGz7R86EPNJAJViL1_a/view?usp=sharing"><img src="assets/cta-resume.svg" height="36" alt="Resume (PDF)" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/worralop-sric/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-linkedin-dark.svg" /><img src="assets/cta-linkedin-light.svg" height="36" alt="LinkedIn" /></picture></a>&nbsp;
+  <a href="mailto:worralop.sric@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-email-dark.svg" /><img src="assets/cta-email-light.svg" height="36" alt="Email" /></picture></a>
 </p>
 
 ## Work Experience
@@ -19,21 +18,21 @@ I work on machine learning, AI, and data science, and I teach programming and ma
   <img src="assets/card-singsamut.svg" width="412" alt="Bloom pointing at a domain and range problem on a projected slide. Guest Math Instructor at Singsamut School: a 6-hour intensive A-Level Math 1 lecture for grade 12 students on 9 December 2026." />
 </p>
 
-Click the Agoda card to read my internship report, or expand below for full details of both roles.
+Click the Agoda card to read my internship report, or expand below for full details.
 
 <details>
 <summary>Work experience details</summary>
 
 **Backend Software Engineer Intern, Agoda** (May to September 2026)
 
-- Worked at Agoda Services Company Limited on the Tax Core team (Engineering and Technology, finance engineering) at the One Bangkok Tower 5 office in Bangkok under a hybrid schedule (3 days onsite, 2 days online). Tax Core manages taxes for more than 6,000,000 properties in over 200 countries.
-- Worked as a full Scrum team member across daily stand-ups, sprint ceremonies, backlog tickets, and code reviews, fulfilling Chulalongkorn University's `2100301 Engineering Practice` internship requirements.
+- Joined the Tax Core team (Engineering and Technology, finance engineering) at Agoda Services Company Limited's One Bangkok Tower 5 office, working 3 days onsite and 2 days online. Tax Core manages taxes for more than 6,000,000 properties in over 200 countries.
+- Participated as a full Scrum team member across daily stand-ups, sprint ceremonies, backlog tickets, and code reviews to fulfill Chulalongkorn University's `2100301 Engineering Practice` internship requirements.
 - Built a GraphQL query endpoint on the tax-settings system to filter tax configuration by eligibility criteria, with tests and code review.
 - Reworked GraphQL update endpoints to enforce a new tax database policy for DevOps traceability, added alerts for policy-violating updates, and added access control on the hotel tax admin page.
 - Audited the hotel tax management admin page for missing translations, filed translation requests, and coordinated with the language team and non-technical colleagues.
 - Investigated a bulk-configuration bug on a hotel supply admin tool from frontend to backend, verified it as a test-environment artifact, and filed a separate minor issue ticket.
-- Migrated transactional finance and tax tables from **MSSQL** into the **StarRocks** data lake, handling database permissions, scheduled ingestion, partitioning, and data validation.
-- Added a fallback metadata lookup via **OpenMetadata** to an internal finance AI assistant for undocumented tables, and wrote a repeatable guide (usable from Claude Code and Cursor) to auto-generate table and column descriptions.
+- Migrated transactional finance and tax tables from MSSQL into the StarRocks data lake, handling database permissions, scheduled ingestion, partitioning, and data validation.
+- Added a fallback metadata lookup via OpenMetadata to an internal finance AI assistant for undocumented tables, and wrote a repeatable guide (usable from Claude Code and Cursor) to auto-generate table and column descriptions.
 - **Tech Stack:** Kotlin, GraphQL, SQL, MSSQL, StarRocks, OpenMetadata, .NET, Docker, Kubernetes, GitLab.
 - Internship report and LaTeX bi-weekly template: [2100301-ENGINEERING-PRACTICE](https://github.com/reisenx/2100301-ENGINEERING-PRACTICE).
 
@@ -46,14 +45,10 @@ Click the Agoda card to read my internship report, or expand below for full deta
 
 ## Teaching
 
-Besides engineering work, I enjoy teaching as a tutor, university TA, or just helping a friend out.
-
-- **4+ years** of tutoring math, computer programming, and chemistry.
-- **Online instructor** at [Pixelmath Education](https://pixelmathschool.com/tutors/bloom), teaching Python and university entrance exam preparation.
-- **Teaching assistant (TA)** at Chula Engineering for **5 semesters** across 5 courses, helping over 1,000 students in total.
+Besides engineering work, I have spent 4+ years teaching math, programming, and chemistry as an online instructor at [Pixelmath Education](https://pixelmathschool.com/tutors/bloom) and a Chula Engineering TA for 5 semesters across 5 courses (over 1,000 students).
 
 <p>
-  <a href="https://github.com/reisenx/2110101-COMP-PROG"><img src="assets/card-2110101.svg" width="412" alt="2110101 Computer Programming: 150,000+ views, Python, Chula's top study hub in Thai for engineering freshmen" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/reisenx/2110101-COMP-PROG"><img src="assets/card-2110101.svg" width="412" alt="2110101 Computer Programming: 150,000+ views, Python study hub in Thai for Chula engineering freshmen" /></a>&nbsp;&nbsp;
   <a href="https://pixelmathschool.com/tutors/bloom"><img src="assets/card-teaching.svg" width="412" alt="Pixelmath and Chula TA: 4+ years experience, 1,000+ students" /></a>
 </p>
 
@@ -61,9 +56,9 @@ Besides engineering work, I enjoy teaching as a tutor, university TA, or just he
 
 Sharing notes has been a big part of my time in Computer Engineering at Chulalongkorn University. Here are my main study repositories:
 
-- [**2110101 Computer Programming**](https://github.com/reisenx/2110101-COMP-PROG) (Python, 150,000+ views, 69 stars): Complete Python study hub in Thai for Chula engineering freshmen.
-- [**2110263 Digital Computer Logic Lab I**](https://github.com/reisenx/2110263-DIG-LOGIC-LAB-I) (19 stars): Step-by-step digital circuit lab guide for second-year Chula computer engineering students.
-- [**2110211 Introduction to Data Structures**](https://github.com/reisenx/2110211-INTRO-DATA-STRUCT) (C++, 17 stars): Worked C++ solutions to data structure problems for second-year Chula computer engineering students.
+- [**2110101 Computer Programming**](https://github.com/reisenx/2110101-COMP-PROG) (Python, 150,000+ views, 69 stars): Complete Thai Python study hub for Chula freshmen.
+- [**2110263 Digital Computer Logic Lab I**](https://github.com/reisenx/2110263-DIG-LOGIC-LAB-I) (19 stars): Step-by-step digital circuit lab guide for second-year Chula CP students.
+- [**2110211 Introduction to Data Structures**](https://github.com/reisenx/2110211-INTRO-DATA-STRUCT) (C++, 17 stars): Worked C++ solutions for second-year Chula data structures.
 
 <details>
 <summary>All 14 course repositories, TA history, and Pixelmath</summary>
@@ -123,15 +118,15 @@ Assisted lecturers in class, answered Python and C++ debugging questions, helped
 ### Machine Learning and AI
 
 - **Traffy Fondue report classification** ([Repo](https://github.com/reisenx/2110446-DSDE-MIDTERM), [Kaggle](https://www.kaggle.com/worralopsrichainont)): routes 300,000+ Bangkok citizen complaints across 12 government departments using fine-tuned PhayaThaiBERT (PyTorch, PyThaiNLP).
-- **Thailand Election 2026 OCR** ([Repo](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT), [Video](https://youtu.be/yIXDCJW54C4)): extracts and analyzes Thailand's 2026 election result sheets using OCR (Python, Jupyter).
+- **Thailand Election 2026 OCR** ([Repo](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT), [Video](https://youtu.be/yIXDCJW54C4)): extracts and analyzes Thailand's 2026 election sheets with Python OCR.
 - **Othello AI** ([Repo](https://github.com/reisenx/2110477-AI-FINAL-PROJECT), [Video](https://youtu.be/x50E3g-_kqo)): compares greedy, Minimax, Alpha-Beta, and MCTS agents, paired with a playable `pygame` build.
-- **AI-generated music detection** ([Video](https://youtu.be/KV_gNYmv_i8)): ConvNeXt spectrogram classifier where noise augmentation solved shortcut learning and reached ROC-AUC 0.85 on an external test set.
+- **AI-generated music detection** ([Video](https://youtu.be/KV_gNYmv_i8)): PyTorch ConvNeXt spectrogram classifier (Pattern Recognition) using noise augmentation to reach ROC-AUC 0.85 externally.
 
 ### Software Engineering
 
 - **Intania Expo 111** ([Repo](https://github.com/esc-chula/intania-expo-2025)): Chula Engineering's 2025 open-house site, serving 10,000+ visitors for registration, activity booking, and schedules. I was Project Manager for team recruitment, planning, and deployment.
 - **iCanteen Game** ([Repo](https://github.com/OmsinKrissada/icanteen-game), [Play Online](https://omsinkrissada.github.io/icanteen-game/)): Godot game where an engineering student buys lunch before a canteen pigeon steals it. I built the main menu, level select, saving, inventory, and tutorial.
-- **Pawradise Inn** ([Repo](https://github.com/Pawradise-Inn/pawradise-inn), [Live Demo](https://pawradise-inn-eight.vercel.app)): pet hotel booking app (React, Express, Prisma). I built the staff pages and Playwright end-to-end tests.
+- **Pawradise Inn** ([Repo](https://github.com/Pawradise-Inn/pawradise-inn), [Live Demo](https://pawradise-inn-eight.vercel.app)): pet hotel booking app (React, Express, Prisma); I built staff pages and Playwright E2E tests.
 
 <details>
 <summary>Technical project notes, additional projects, and ESC leadership</summary>
@@ -140,7 +135,7 @@ Assisted lecturers in class, answered Python and C++ debugging questions, helped
 
 - **Super AI Engineer Season 5** (June 2025): National AI development program organized by the Artificial Intelligence Association of Thailand (AIAT).
 - **Explainable AI for Ethical Finance Hackathon 2025** (23 to 27 June 2025): International online hackathon and Super AI Season 5 side event run by AIAT and SCBX as part of the UNESCO Global Forum on the Ethics of AI.
-- **Long Overdue Debtor prediction, AI Hack Thailand 2025** (October 2025): Team leader on a 5-person team predicting loan applicant default probability from a noisy 42-column dataset. Built the cleaning and feature pipeline (IQR capping, quantile binning, engineered income/loan ratio features), applied pseudo-labeling (confidence thresholds <=0.30 and >=0.70), and blended CatBoost, LightGBM, and logistic regression (40/40/20) with an AutoGluon baseline.
+- **Long Overdue Debtor prediction, AI Hack Thailand 2025** (October 2025): Led a 5-person team predicting loan applicant default probability from a noisy 42-column dataset. Built the cleaning and feature pipeline (IQR capping, quantile binning, engineered income/loan ratio features), applied pseudo-labeling (confidence thresholds <=0.30 and >=0.70), and blended CatBoost, LightGBM, and logistic regression (40/40/20) with an AutoGluon baseline.
 - **Traffy Fondue report classification** (`2110446-DSDE-MIDTERM`, March 2026): Multi-label Thai complaint classifier (`BCEWithLogitsLoss`) trained on 304,284 NECTEC/BMA reports across 12 departments. Used pandas, regex, PyThaiNLP normalization, 90:10 iterative stratification, PyTorch DataModule, PhayaThaiBERT with dynamic learning rate, and threshold tuning.
 - **AI-generated music detection** (`2110573 Pattern Recognition`): Data Engineer on a 6-person team. Built a 10,195-clip dataset (10-second 44.1 kHz WAV clips from MusicCaps vs Suno and SONICS) with MP3 compression, MUSAN noise, volume jitter, and 1-second shuffling augmentations. Trained a ConvNeXt-Small STFT spectrogram classifier with sliding-window inference. On a 112-song multilingual external test set, augmentation raised accuracy from 60% to 77%, F1 from 0.37 to 0.76, and ROC-AUC from 0.76 to 0.85 (Min-DCF 0.20), beating AASIST, RawNet2, and ViT baselines.
 - **Othello AI** (`2110477-AI-FINAL-PROJECT`, 2026/1): Compares Random, Greedy, Minimax, Alpha-Beta (iterative deepening + square-value move ordering), and MCTS (UCB1) on nodes searched, runtime, and round-robin play. Includes a Windows `.exe` release and `pytest` suite (`Python`, `pygame`, `uv`).
@@ -172,7 +167,7 @@ Worked with students and professors across 12 engineering departments supporting
 
 ## Skills
 
-Filled badges highlight my strongest daily tools.
+Filled badges mark my strongest daily tools.
 
 <p><strong>Languages:</strong><br/>
 <img src="assets/badges/skill-python.svg" height="30" alt="Python (strongest)" />
@@ -242,19 +237,19 @@ Email: [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com) · [Back to top
 
 ### วรลภย์ ศรีชัยนนท์ (บลูม)
 
-วรลภย์ ศรีชัยนนท์ (ชื่อเล่น บลูม หรือที่รู้จักในกลุ่มนิสิตว่า บลูม วิศวะจุฬา) เป็นนิสิตภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย กรุงเทพมหานคร (คาดว่าจะสำเร็จการศึกษาปี 2027, เกรดเฉลี่ยสะสม 3.63) เพิ่งสำเร็จการฝึกงานตำแหน่ง Backend Software Engineer ที่ Agoda ช่วงเดือนพฤษภาคมถึงกันยายน 2026 สนใจงานด้าน Machine Learning, AI, Data Science และการสอนเขียนโปรแกรมและคณิตศาสตร์ ทั้งในฐานะผู้ช่วยสอน (TA) และติวเตอร์
+วรลภย์ ศรีชัยนนท์ (ชื่อเล่น บลูม หรือที่รู้จักในกลุ่มนิสิตว่า บลูม วิศวะจุฬา) เป็นนิสิตภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย กรุงเทพมหานคร (คาดว่าจะสำเร็จการศึกษาปี 2027, เกรดเฉลี่ยสะสม 3.63) ผ่านการฝึกงานตำแหน่ง Backend Software Engineer ที่ Agoda ช่วงเดือนพฤษภาคมถึงกันยายน 2026 ทำงานและทำโปรเจกต์ด้าน Machine Learning, AI, Data Science และการสอนเขียนโปรแกรมและคณิตศาสตร์ ทั้งในฐานะผู้ช่วยสอน (TA) และติวเตอร์
 
 - [เรซูเม่ (PDF)](https://drive.google.com/file/d/1sG1Pn5SNav6dfWGz7R86EPNJAJViL1_a/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/worralop-sric/) · [Email](mailto:worralop.sric@gmail.com)
 
 #### ประสบการณ์ทำงาน
 
-- **Backend Software Engineer Intern, Agoda** (พฤษภาคม ถึง กันยายน 2026): วรลภย์ ศรีชัยนนท์ ฝึกงานที่บริษัท Agoda Services Company Limited ในทีม Tax Core (สายงาน Engineering and Technology ด้าน finance engineering) ณ สำนักงาน One Bangkok Tower 5 กรุงเทพมหานคร แบบ hybrid (เข้าสำนักงาน 3 วัน และออนไลน์ 2 วัน) โดยทีม Tax Core ดูแลระบบภาษีสำหรับที่พักมากกว่า 6,000,000 แห่งในกว่า 200 ประเทศ และได้ปฏิบัติงานในทีม Scrum ควบคู่กับการผ่านเกณฑ์รายวิชา `2100301 Engineering Practice`
+- **Backend Software Engineer Intern, Agoda** (พฤษภาคม ถึง กันยายน 2026): วรลภย์ ศรีชัยนนท์ ฝึกงานที่บริษัท Agoda Services Company Limited ในทีม Tax Core (สายงาน Engineering and Technology ด้าน finance engineering) ณ สำนักงาน One Bangkok Tower 5 กรุงเทพมหานคร แบบ hybrid (เข้าสำนักงาน 3 วัน และออนไลน์ 2 วัน) โดยทีม Tax Core ดูแลระบบภาษีสำหรับที่พักมากกว่า 6,000,000 แห่งในกว่า 200 ประเทศ โดยร่วมงานกับทีมแบบ Scrum เต็มรูปแบบตามเกณฑ์การฝึกงานรายวิชา `2100301 Engineering Practice` ของจุฬาลงกรณ์มหาวิทยาลัย
   - พัฒนา GraphQL query endpoint บนระบบจัดการการตั้งค่าภาษีเพื่อดึงข้อมูลภาษีตามเงื่อนไข พร้อมชุดทดสอบและ code review
-  - ปรับปรุง GraphQL update endpoints ให้สอดคล้องกับนโยบายฐานข้อมูลภาษีใหม่เพื่อให้ DevOps ตรวจสอบย้อนหลังได้ พร้อมเพิ่มระบบแจ้งเตือนเมื่อมีการแก้ไขที่ผิดนโยบาย และเพิ่มระบบควบคุมสิทธิ์การเข้าถึง (access control) บนหน้าผู้ดูแลภาษีโรงแรม
-  - ตรวจสอบการรองรับหลายภาษา (multilingual coverage) ของหน้าจัดการภาษีโรงแรม ยื่นคำขอแปลภาษา และประสานงานกับทีมภาษาและฝ่ายที่ไม่ใช่สายเทคนิค
-  - สืบสวนบั๊กการตั้งค่าแบบกลุ่มบนเครื่องมือดูแลฝั่ง hotel supply ตั้งแต่ frontend จนถึง backend ยืนยันสาเหตุจากสภาพแวดล้อมทดสอบ และเปิด ticket สำหรับปัญหาส่วนย่อยที่พบเพิ่มเติม
-  - ย้ายข้อมูลตารางการเงินและภาษีจาก **MSSQL** เข้าสู่ data lake บน **StarRocks** ครอบคลุมการจัดการสิทธิ์ฐานข้อมูล การตั้งเวลา ingestion การทำ partitioning และการตรวจสอบความถูกต้องของข้อมูล
-  - เพิ่มระบบค้นหา metadata สำรองผ่าน **OpenMetadata** ให้กับ internal finance AI assistant สำหรับตารางที่ยังไม่มีคำอธิบาย พร้อมจัดทำคู่มือขั้นตอนการทำงานที่ทำซ้ำได้ (ใช้งานผ่าน Claude Code และ Cursor) เพื่อสร้างคำอธิบายตารางและคอลัมน์อัตโนมัติ
+  - ปรับปรุง GraphQL update endpoints ให้เป็นไปตามนโยบายฐานข้อมูลภาษีใหม่เพื่อให้ DevOps ตรวจสอบย้อนหลังได้ พร้อมเพิ่มระบบแจ้งเตือนเมื่อมีการแก้ไขที่ผิดนโยบาย และเพิ่มระบบควบคุมสิทธิ์การเข้าถึง (access control) บนหน้าจัดการภาษีโรงแรม
+  - ตรวจสอบการรองรับหลายภาษา (multilingual coverage) ของหน้าจัดการภาษีโรงแรม ยื่นคำขอแปลภาษา และประสานงานกับทีมภาษาและเพื่อนร่วมงานนอกสายเทคนิค
+  - ไล่หาสาเหตุบั๊กการตั้งค่าแบบกลุ่มบนเครื่องมือจัดการฝั่ง hotel supply ตั้งแต่ frontend จนถึง backend ยืนยันสาเหตุจากสภาพแวดล้อมทดสอบ และเปิด ticket สำหรับปัญหาส่วนย่อยที่พบเพิ่มเติม
+  - ย้ายข้อมูลตารางการเงินและภาษีจาก MSSQL เข้าสู่ data lake บน StarRocks ครอบคลุมการจัดการสิทธิ์ฐานข้อมูล การตั้งเวลา ingestion การทำ partitioning และการตรวจสอบความถูกต้องของข้อมูล
+  - เพิ่มระบบค้นหา metadata สำรองผ่าน OpenMetadata ให้กับ internal finance AI assistant สำหรับตารางที่ยังไม่มีคำอธิบาย พร้อมจัดทำคู่มือสำหรับใช้งานซ้ำได้ (ผ่าน Claude Code และ Cursor) เพื่อสร้างคำอธิบายตารางและคอลัมน์อัตโนมัติ
   - **Tech Stack:** Kotlin, GraphQL, SQL, MSSQL, StarRocks, OpenMetadata, .NET, Docker, Kubernetes, GitLab
   - รายงานการฝึกงานและเทมเพลต LaTeX รายสองสัปดาห์: [2100301-ENGINEERING-PRACTICE](https://github.com/reisenx/2100301-ENGINEERING-PRACTICE)
 - **วิทยากรพิเศษวิชาคณิตศาสตร์, โรงเรียนสิงห์สมุทร** (9 ธันวาคม 2026): ได้รับเชิญสอนคณิตศาสตร์แก่นักเรียนชั้นมัธยมศึกษาปีที่ 6 โครงการ Mini English Program (MEP) จังหวัดชลบุรี ในหลักสูตรติวเข้ม 6 ชั่วโมง (เวลา 09:00 ถึง 16:00 น.) เพื่อเตรียมสอบเข้ามหาวิทยาลัยวิชา A-Level คณิตศาสตร์ 1
@@ -263,7 +258,7 @@ Email: [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com) · [Back to top
 
 วรลภย์ ศรีชัยนนท์ สอนคณิตศาสตร์ การเขียนโปรแกรมคอมพิวเตอร์ และเคมี มากว่า 4 ปี ทั้งในบทบาทผู้ช่วยสอนระดับมหาวิทยาลัย ติวเตอร์ และวิทยากรค่ายวิชาการ
 
-- **ผู้ช่วยสอน (TA) คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย** (สิงหาคม 2024 ถึง ปัจจุบัน): สอนรวม 5 ภาคการศึกษา รวม 5 วิชา (8 รายการสอน) ดูแลนิสิตวิศวกรรมศาสตร์มากกว่า 1,000 คน โดยช่วยอาจารย์ในคาบเรียน ตอบคำถามเขียนโปรแกรมภาษา Python และ C++ แก้ปัญหาเฉพาะบุคคล และช่วยตรวจประเมินผลสอบ
+- **ผู้ช่วยสอน (TA) คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย** (สิงหาคม 2024 ถึง ปัจจุบัน): สอนมาแล้ว 5 ภาคการศึกษา รวม 5 วิชา (8 รายการสอน) ดูแลนิสิตวิศวกรรมศาสตร์มากกว่า 1,000 คน โดยช่วยอาจารย์ในคาบเรียน ตอบคำถามเขียนโปรแกรมภาษา Python และ C++ แก้ปัญหาเฉพาะบุคคล และช่วยตรวจประเมินผลสอบ
   - 2024/1: 2110101 Computer Programming
   - 2024/2: 2110101 Computer Programming
   - 2025/1: 2110101 Computer Programming
@@ -304,15 +299,15 @@ Email: [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com) · [Back to top
   - **รองชนะเลิศอันดับ 1** โจทย์ Liver Fibrosis Severity Prediction
   - **รองชนะเลิศอันดับ 2** โจทย์ Bias Correction GSMaP Prediction
   - **รองชนะเลิศอันดับ 2** โจทย์ Cognitive Profiling Prediction
-- [**Explainable AI for Ethical Finance Hackathon 2025**](https://www.globalforumethicsai.com/side-events/international-online-hackathon-2025-financial-analysis-agent-with-explainable-ai) (23 ถึง 27 มิถุนายน 2025): การแข่งขันออนไลน์ระดับนานาชาติภายใต้โครงการ Super AI Engineer Season 5 โดยความร่วมมือของ AIAT และ SCBX ซึ่งเป็นกิจกรรมคู่ขนานของ UNESCO Global Forum on the Ethics of AI ได้รับรางวัล**รองชนะเลิศอันดับ 2** ในโจทย์ Financial Analysis Agent
-- **Long Overdue Debtor prediction, AI Hack Thailand 2025** (ตุลาคม 2025): หัวหน้าทีม (ทีม 5 คน) พัฒนาโมเดลทำนายความน่าจะเป็นการค้างชำระหนี้ระยะยาวจากชุดข้อมูล 42 คอลัมน์ที่มีค่าสูญหาย รูปแบบวันที่ปะปน และค่าผิดปกติ สร้าง pipeline ทำความสะอาดและคัดเลือกคุณลักษณะ (IQR capping, quantile binning, ฟีเจอร์สัดส่วนรายได้และวงเงินกู้) ใช้ pseudo-labeling (เกณฑ์ <=0.30 และ >=0.70) และผสานโมเดล CatBoost, LightGBM และ logistic regression (40/40/20) ควบคู่กับ AutoGluon baseline
+- [**Explainable AI for Ethical Finance Hackathon 2025**](https://www.globalforumethicsai.com/side-events/international-online-hackathon-2025-financial-analysis-agent-with-explainable-ai) (23 ถึง 27 มิถุนายน 2025): การแข่งขันออนไลน์ระดับนานาชาติภายใต้โครงการ Super AI Engineer Season 5 โดยความร่วมมือของ AIAT และ SCBX ซึ่งเป็นกิจกรรมคู่ขนานของ UNESCO Global Forum on the Ethics of AI ได้รับรางวัล **รองชนะเลิศอันดับ 2** ในโจทย์ Financial Analysis Agent
+- **Long Overdue Debtor prediction, AI Hack Thailand 2025** (ตุลาคม 2025): หัวหน้าทีม 5 คน พัฒนาโมเดลทำนายความน่าจะเป็นการค้างชำระหนี้ระยะยาวจากชุดข้อมูล 42 คอลัมน์ที่มีค่าสูญหาย รูปแบบวันที่ปะปน และค่าผิดปกติ สร้าง pipeline ทำความสะอาดข้อมูลและสร้างฟีเจอร์ (IQR capping, quantile binning, ฟีเจอร์สัดส่วนรายได้และวงเงินกู้) ใช้ pseudo-labeling (เกณฑ์ <=0.30 และ >=0.70) และผสานโมเดล CatBoost, LightGBM และ logistic regression (40/40/20) ควบคู่กับ AutoGluon baseline
 
 **โปรเจกต์ Machine Learning และ AI**
 
 - **Traffy Fondue report classification** ([Repo](https://github.com/reisenx/2110446-DSDE-MIDTERM), [Kaggle](https://www.kaggle.com/worralopsrichainont), มีนาคม 2026): โมเดลจำแนกข้อความร้องเรียนภาษาไทยแบบ multi-label (`BCEWithLogitsLoss`) จากข้อมูล 304,284 เรื่องของแพลตฟอร์ม Traffy Fondue (NECTEC และกรุงเทพมหานคร) ไปยัง 12 หน่วยงานราชการ ใช้ pandas, regex, PyThaiNLP, การแบ่งข้อมูล iterative stratification 90:10, PyTorch DataModule, การ fine-tune โมเดล PhayaThaiBERT และปรับ threshold
 - **Thailand Election 2026 OCR** ([Repo](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT), [Video](https://youtu.be/yIXDCJW54C4), 2025/2): โปรเจกต์ปลายภาครายวิชา `2110446 Data Science and Data Engineering` ใช้ Python และ Jupyter Notebook อ่านเอกสารผลการเลือกตั้งทั่วไปของประเทศไทยปี 2026 ด้วย OCR พร้อมวิเคราะห์ผลคะแนน
 - **Othello AI** ([Repo](https://github.com/reisenx/2110477-AI-FINAL-PROJECT), [Video](https://youtu.be/x50E3g-_kqo), 2026/1): โปรเจกต์ปลายภาครายวิชา `2110477 Artificial Intelligence` เปรียบเทียบเอเจนต์ 5 แบบ (Random, Greedy, Minimax, Alpha-Beta pruning แบบ iterative deepening และ move ordering รวมถึง MCTS แบบ UCB1) ทั้งจำนวนโหนด เวลาประมวลผล และการแข่งพบกันหมด พร้อมเกมที่เล่นได้จริงด้วย `pygame`, ไฟล์ `.exe` สำหรับ Windows และชุดทดสอบ (Python, `pygame`, `uv`, `pytest`)
-- **AI-generated music detection** ([Video](https://youtu.be/KV_gNYmv_i8), `2110573 Pattern Recognition`): ปฏิบัติหน้าที่ Data Engineer ในทีม 6 คน สร้างชุดข้อมูล 10,195 คลิป (เสียง WAV 10 วินาที 44.1 kHz จาก MusicCaps เทียบกับ Suno และ SONICS) เพิ่ม data augmentation ด้วยการบีบอัด MP3 เสียงรบกวน MUSAN การปรับระดับเสียง และการสลับช่วงเสียง 1 วินาที เทรนตัวจำแนก ConvNeXt-Small จาก STFT spectrogram พร้อม sliding-window inference ซึ่งช่วยเพิ่มผลลัพธ์บนชุดทดสอบภายนอก 112 เพลงหลายภาษา จาก accuracy 60% เป็น 77%, F1 จาก 0.37 เป็น 0.76 และ ROC-AUC จาก 0.76 เป็น 0.85 (Min-DCF 0.20) เหนือกว่า baseline อย่าง AASIST, RawNet2 และ ViT
+- **AI-generated music detection** ([Video](https://youtu.be/KV_gNYmv_i8), `2110573 Pattern Recognition`): ทำหน้าที่ Data Engineer ในทีม 6 คน สร้างชุดข้อมูล 10,195 คลิป (เสียง WAV 10 วินาที 44.1 kHz จาก MusicCaps เทียบกับ Suno และ SONICS) เพิ่ม data augmentation ด้วยการบีบอัด MP3 เสียงรบกวน MUSAN การปรับระดับเสียง และการสลับช่วงเสียง 1 วินาที เทรนโมเดลจำแนก ConvNeXt-Small จาก STFT spectrogram พร้อม sliding-window inference ซึ่งช่วยเพิ่มผลลัพธ์บนชุดทดสอบภายนอก 112 เพลงหลายภาษา จาก accuracy 60% เป็น 77%, F1 จาก 0.37 เป็น 0.76 และ ROC-AUC จาก 0.76 เป็น 0.85 (Min-DCF 0.20) เหนือกว่า baseline อย่าง AASIST, RawNet2 และ ViT
 
 **โปรเจกต์ Software Engineering และโปรเจกต์เพิ่มเติม**
 
@@ -330,12 +325,12 @@ Email: [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com) · [Back to top
 
 **คณะกรรมการนิสิตคณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย (ESC)**, ฝ่ายวิชาการ (พฤษภาคม 2024 ถึง พฤษภาคม 2025) ประสานงานกับนิสิตและคณาจารย์ทั้ง 12 ภาควิชาเพื่อสนับสนุนนิสิตปริญญาตรีกว่า 5,000 คน ผ่าน 6 โครงการวิชาการที่มีผู้เข้าร่วมรวมกว่า 14,000 คน ได้แก่:
 
-- **Intania Starter Kit 2024**: คลังสื่อการเรียนกลางสำหรับนิสิตวิศวะปี 1 (~1,000 คน/ปี; Academic Team)
-- **Get Ready, Freshy! 2024** (~100 ถึง 200 คน; President, Board of Directors)
-- **Junior Info Session 2024** (Registration Department)
-- **Intania Job Fair 2024** (นิสิต 3,000+ คน; IT Department)
-- **Integration Bee 2025** (~100 ถึง 200 คน; Vice President, Board of Directors)
-- **Intania Expo 2025** (ผู้ใช้ 10,000+ คน; Project Manager)
+- Intania Starter Kit 2024: คลังสื่อการเรียนกลางสำหรับนิสิตวิศวะปี 1 (~1,000 คน/ปี; Academic Team)
+- Get Ready, Freshy! 2024 (~100 ถึง 200 คน; President, Board of Directors)
+- Junior Info Session 2024 (Registration Department)
+- Intania Job Fair 2024 (นิสิต 3,000+ คน; IT Department)
+- Integration Bee 2025 (~100 ถึง 200 คน; Vice President, Board of Directors)
+- Intania Expo 2025 (ผู้ใช้ 10,000+ คน; Project Manager)
 
 #### ทักษะ ใบรับรอง และการศึกษา
 
@@ -346,9 +341,9 @@ Email: [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com) · [Back to top
 - **ภาษาต่างประเทศ:** ภาษาไทย (เจ้าของภาษา), ภาษาอังกฤษ (IELTS 7.5), ภาษาญี่ปุ่น (JLPT N5), ภาษาเยอรมัน (Goethe-Zertifikat A1)
 - **ใบรับรอง:** Huawei Certified Cloud Developer Associate (HCCDA) เดือนกันยายน 2026 สาขา HCCDA-Tech Essentials และ HCCDA-AI
 - **การศึกษา:**
-  - **จุฬาลงกรณ์มหาวิทยาลัย**: วศ.บ. วิศวกรรมคอมพิวเตอร์ (2023 ถึง 2027 โดยประมาณ), เกรดเฉลี่ยสะสม 3.63
+  - **จุฬาลงกรณ์มหาวิทยาลัย**: วศ.บ. วิศวกรรมคอมพิวเตอร์ (2023 ถึง 2027, คาดว่าจะสำเร็จการศึกษา), เกรดเฉลี่ยสะสม 3.63
   - **มหาวิทยาลัยรามคำแหง**: ศศ.บ. ภาษาอังกฤษ (2020 ถึง 2025)
-  - **โรงเรียนสวนกุหลาบวิทยาลัย**: โครงการห้องเรียนพิเศษวิทยาศาสตร์และคณิตศาสตร์ (GATE, รุ่น OSK141) (2020 ถึง 2022)
+  - **โรงเรียนสวนกุหลาบวิทยาลัย**: โครงการห้องเรียนพิเศษวิทยาศาสตร์และคณิตศาสตร์ (GATE, รุ่น OSK141), 2020 ถึง 2022
 
 #### ช่องทางติดต่อ
 
