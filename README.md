@@ -207,14 +207,121 @@ The largest student organization in Chula Engineering; collaborated with student
 <details>
 <summary>Thai version</summary>
 
-**วรลภย์ ศรีชัยนนท์ (บลูม)** เป็นนิสิตวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย อดีตนักศึกษาฝึกงานตำแหน่ง Backend Software Engineer ที่ Agoda บลูมมีความสนใจด้าน Machine Learning, AI และ Data Science เป็นพิเศษ
+## วรลภย์ ศรีชัยนนท์ (บลูม)
 
-ด้านการสอน บลูมทำงานเป็นผู้ช่วยสอน (TA) ในวิชา 2110101 Computer Programming และวิชาอื่น ๆ ของคณะวิศวะ จุฬาฯ กว่า 5 วิชา และทำงานเป็นติวเตอร์ส่วนตัวในวิชาคณิตศาสตร์ คอมพิวเตอร์ และเคมีแก่นักเรียนมัธยมมามากกว่า 4 ปี และยังเปิดคอร์สออนไลน์ที่ Pixelmath Education ในวิชา Computer Programming ของคณะวิศวะ จุฬาฯ ติวเพื่อเตรียมสอบ CU-ENT และ COMPAS PY-1 ของคณะวิศวะ จุฬาฯ และยังได้รับเชิญเป็นวิทยากรพิเศษให้ติวคณิตศาสตร์อย่างเข้มข้นเพื่อเตรียมความพร้อมสู่การสอบ A-Level คณิตศาสตร์ 1 ที่โรงเรียนสิงห์สมุทร จังหวัดชลบุรี นอกจากนี้ยังเป็นประธานฝ่ายวิชาการค่าย FE Camp ครั้งที่ 18 ซึ่งเป็นค่ายติวสอบเข้ามหาลัยที่ใหญ่ที่สุดของคณะวิศวะ จุฬาฯ อีกด้วย
+**วรลภย์ ศรีชัยนนท์** (ชื่อเล่น **บลูม** หรือที่รู้จักกันในนาม **บลูม วิศวะจุฬา**) เป็นนิสิตภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย กรุงเทพมหานคร เพิ่งสำเร็จการฝึกงานตำแหน่ง Backend Software Engineer ที่ Agoda โดยมีความเชี่ยวชาญและความสนใจด้าน Machine Learning, AI, Data Science และการสอนเขียนโปรแกรมคอมพิวเตอร์และคณิตศาสตร์ ทั้งในฐานะผู้ช่วยสอน (TA) ของคณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย และติวเตอร์
 
-เป็นเจ้าของ repository สรุปเนื้อหาวิชาของภาควิชาวิศวกรรมคอมพิวเตอร์ จุฬาฯ ที่รุ่นน้องใช้อ่านสอบ เช่น 2110101 Computer Programming, 2110263 Digital Logic Lab และ 2110211 Data Structures
+- [เรซูเม่ (PDF)](https://drive.google.com/file/d/1sG1Pn5SNav6dfWGz7R86EPNJAJViL1_a/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/worralop-sric/) · [Email](mailto:worralop.sric@gmail.com)
 
-ผลงานด้าน AI: รองชนะเลิศอันดับ 1 และอันดับ 2 (สองรายการ) ใน Super AI Engineer Season 5, รองชนะเลิศอันดับ 2 Ethical Finance Hackathon 2025, โมเดลจำแนกเรื่องร้องเรียน Traffy Fondue ด้วย PhayaThaiBERT และหัวหน้าทีมใน AI Hack Thailand 2025
+### ประสบการณ์ทำงาน
 
-ศิษย์เก่าโรงเรียนสวนกุหลาบวิทยาลัย โครงการ GATE (OSK141)
+- **Backend Software Engineer Intern, Agoda** (พฤษภาคม – กันยายน 2026): วรลภย์ ศรีชัยนนท์ ฝึกงานที่บริษัท Agoda Services Company Limited ในทีม Tax Core (สายงาน Engineering and Technology ด้าน finance engineering) ณ สำนักงาน One Bangkok Tower 5 กรุงเทพมหานคร แบบ hybrid (เข้าสำนักงาน 3 วัน และออนไลน์ 2 วัน) โดยทีม Tax Core ดูแลระบบภาษีสำหรับที่พักมากกว่า 6,000,000 แห่งในกว่า 200 ประเทศ และได้ปฏิบัติงานในทีม Scrum อย่างเต็มรูปแบบควบคู่กับการผ่านเกณฑ์รายวิชา `2100301 Engineering Practice`
+  - พัฒนา GraphQL query endpoint แบบ end-to-end บนระบบจัดการการตั้งค่าภาษี เพื่อดึงข้อมูลภาษีที่กรองตามเงื่อนไข พร้อม automated tests และ code review
+  - ปรับปรุง GraphQL update endpoints ให้สอดคล้องกับนโยบายฐานข้อมูลภาษีใหม่เพื่อให้ DevOps ตรวจสอบย้อนหลังได้ พร้อมเพิ่มระบบแจ้งเตือนเมื่อมีการแก้ไขที่ผิดนโยบาย และเพิ่มระบบควบคุมสิทธิ์การเข้าถึง (access control) บนหน้าผู้ดูแลภาษีโรงแรม
+  - ตรวจสอบการรองรับหลายภาษา (multilingual coverage) ของหน้าจัดการภาษีโรงแรม ยื่นคำขอแปลภาษา และประสานงานกับทีมภาษาและฝ่ายที่ไม่ใช่สายเทคนิค
+  - สืบสวนบั๊กการตั้งค่าแบบกลุ่มบนเครื่องมือดูแลฝั่ง hotel supply ตั้งแต่ frontend จนถึง backend ยืนยันสาเหตุจากสภาพแวดล้อมทดสอบ และเปิด ticket สำหรับปัญหาส่วนย่อยที่พบเพิ่มเติม
+  - ย้ายข้อมูลตารางการเงินและภาษีจาก **MSSQL** เข้าสู่ data lake บน **StarRocks** ครอบคลุมการจัดการสิทธิ์ฐานข้อมูล การตั้งเวลา ingestion การทำ partitioning และการตรวจสอบความถูกต้องของข้อมูล
+  - เพิ่มระบบค้นหา metadata สำรองผ่าน **OpenMetadata** ให้กับ internal finance AI assistant สำหรับตารางที่ยังไม่มีเอกสารอธิบาย พร้อมจัดทำคู่มือขั้นตอนการทำงานที่ทำซ้ำได้ (ใช้งานผ่าน Claude Code และ Cursor) เพื่อสร้างคำอธิบายตารางและคอลัมน์โดยอัตโนมัติ
+  - **Tech Stack:** Kotlin, GraphQL, SQL, MSSQL, StarRocks, OpenMetadata, .NET, Docker, Kubernetes, GitLab
+  - รายงานการฝึกงานและเทมเพลต LaTeX สำหรับรายงานรายสองสัปดาห์: [2100301-ENGINEERING-PRACTICE](https://github.com/reisenx/2100301-ENGINEERING-PRACTICE)
+- **วิทยากรพิเศษวิชาคณิตศาสตร์, โรงเรียนสิงห์สมุทร** (9 ธันวาคม 2026): ได้รับเชิญเป็นวิทยากรพิเศษสอนคณิตศาสตร์แก่นักเรียนชั้นมัธยมศึกษาปีที่ 6 โครงการ Mini English Program (MEP) จังหวัดชลบุรี ในหลักสูตรติวเข้ม 6 ชั่วโมง (เวลา 09:00–16:00 น.) เพื่อเตรียมสอบเข้ามหาวิทยาลัยวิชา A-Level คณิตศาสตร์ 1
+
+### ประสบการณ์การสอนและแหล่งเรียนรู้
+
+วรลภย์ ศรีชัยนนท์ มีประสบการณ์สอนคณิตศาสตร์ การเขียนโปรแกรมคอมพิวเตอร์ และเคมี มากกว่า 4 ปี ทั้งในบทบาทผู้ช่วยสอนระดับมหาวิทยาลัย ติวเตอร์ และวิทยากรค่ายวิชาการ
+
+- **ผู้ช่วยสอน (TA) คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย** (สิงหาคม 2024 – ปัจจุบัน): สอนรวม 5 ภาคการศึกษา รวม 5 วิชา (8 รายการสอน) ดูแลนิสิตวิศวกรรมศาสตร์มากกว่า 1,000 คน โดยช่วยอาจารย์ผู้สอนในคาบเรียน ให้คำปรึกษาการเขียนโปรแกรมภาษา Python และ C++ แก้ปัญหาเฉพาะบุคคล รวมถึงร่วมออกแบบเกณฑ์การให้คะแนนและตรวจประเมินผลสอบ
+  - 2024/1: 2110101 Computer Programming
+  - 2024/2: 2110101 Computer Programming
+  - 2025/1: 2110101 Computer Programming
+  - 2025/1: 2110104 Computer Programming (CEDT)
+  - 2025/1: 2110211 Introduction to Data Structures
+  - 2025/1: 2110328 Data Structures and Algorithms
+  - 2025/2: 2110101 Computer Programming
+  - 2026/1: 2102208 Programming for Electrical Engineering
+- **Pixelmath Education และงานสอนพิเศษ** ([โปรไฟล์ติวเตอร์](https://pixelmathschool.com/tutors/bloom)): สอนในนาม **พี่บลูม** เป็น**ติวเตอร์ Pixelmath** ที่เปิดคอร์สออนไลน์แบบเรียนด้วยตนเองรวม 3 คอร์ส (ความยาวรวม 62 ชั่วโมง 40 นาที) ควบคู่กับการรับสอนพิเศษตัวต่อตัวด้านคณิตศาสตร์ คอมพิวเตอร์ และเคมีมากว่า 4 ปี
+  - `[C012A] COMPAS-PY1` (พร้อม AI Grader): 16 ชั่วโมง 33 นาที — สำหรับการติวเข้ามหาวิทยาลัยและพื้นฐานโปรแกรมมิ่ง
+  - `[C011] COMP.PROG Python for University`: 15 ชั่วโมง 27 นาที — คอร์ส**ติว COMP PROG** ภาษา Python สำหรับนิสิตมหาวิทยาลัย
+  - `[E001] Wrap-up and CU-ENT Practice with Mock Exams`: 30 ชั่วโมง 40 นาที — สรุปเนื้อหาและตะลุยโจทย์พร้อมข้อสอบจำลอง CU-ENT
+- **ค่ายวิชาการและกิจกรรมจิตอาสาด้านการสอน**
+  - **FE Camp ครั้งที่ 18** (Fundamental Engineering Camp): ประธานฝ่ายวิชาการ (กรกฎาคม 2024 – พฤษภาคม 2025) และวิทยากรพิเศษวิชาคณิตศาสตร์ของค่ายติวสอบเข้ามหาวิทยาลัยที่ใหญ่ที่สุดของคณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย (ระยะเวลา 7 วัน นักเรียนมัธยมปลายประมาณ 300 คน) รับผิดชอบการวางโครงสร้างหลักสูตร หนังสือเรียน การบรรยาย และข้อสอบจำลอง รวมถึงเคยเป็นวิทยากรพิเศษวิชาคณิตศาสตร์ใน **FE Camp ครั้งที่ 17**
+  - **โครงการพี่สอนน้องครั้งที่ 22**: วิทยากรสอนวิชาเคมีทั่วไป
+  - **พื้นฐานด้านเคมี**: เคยผ่านการอบรมในค่าย สอวน. เคมี (POSN) ศูนย์โรงเรียนบดินทรเดชา
+- **คลังความรู้และสรุปเนื้อหารายวิชา (ภาควิชาวิศวกรรมคอมพิวเตอร์ จุฬาลงกรณ์มหาวิทยาลัย)**
+  - [2110101 Computer Programming](https://github.com/reisenx/2110101-COMP-PROG): แหล่งรวมสรุปเนื้อหาภาษาไทยสำหรับ Python พื้นฐาน, string, list, function, dictionary, tuple, set, NumPy, OOP, โจทย์ฝึกหัด, เฉลย grader และตัวอย่างข้อสอบ (Python)
+  - [2110263 Digital Computer Logic Laboratory I](https://github.com/reisenx/2110263-DIG-LOGIC-LAB-I): คู่มือปฏิบัติการวงจรดิจิทัล 10 แล็บ พร้อมไฟล์จำลอง `.dig` และเฉลยครบทุกหัวข้อ ตั้งแต่ logic gates, decoder, adder, flip-flop, counter ไปจนถึง state machine (C++, Python)
+  - [2110211 Introduction to Data Structures](https://github.com/reisenx/2110211-INTRO-DATA-STRUCT): เฉลยโจทย์โครงสร้างข้อมูลด้วยภาษา C++ ครอบคลุม STL containers (`pair`, `vector`, `set`, `map`, `stack`, `queue`, `priority_queue`), linked list, binary search tree, unordered map และแนวข้อสอบ competitive programming (C++)
+  - [2110327 Algorithm Design](https://github.com/reisenx/2110327-ALGORITHM-DESIGN): ตัวอย่างอัลกอริทึม brute force, sorting, divide and conquer, dynamic programming, greedy algorithms และแบบทดสอบ (C++, Java, Python)
+  - [2110313 Operating Systems and System Programs](https://github.com/reisenx/2110313-OS-SYS-PROG): คู่มือตั้งค่า WSL/VirtualBox ภาษาไทย และกิจกรรมแล็บระบบปฏิบัติการ Linux เช่น shell, process, pthread, synchronization, memory management, file system, kernel module และ container (C)
+  - [2110446 Data Science and Data Engineering](https://github.com/reisenx/2110446-DATA-SCI-ENG): เนื้อหาและงานในรายวิชาครอบคลุม Pandas, data preparation, traditional ML, deep learning, visualization, data extraction/ingestion และ Spark (Jupyter Notebook)
+  - [2110215 Programming Methodology I](https://github.com/reisenx/2110215-PROG-METH-I): แล็บ OOP, สไลด์บรรยาย และตัวอย่างข้อสอบกลางภาค/ปลายภาค (Java)
+  - [2110352 Computer and System Architecture](https://github.com/reisenx/2110352-COM-SYS-ARCH): เฉลยกิจกรรมปฏิบัติการสถาปัตยกรรมคอมพิวเตอร์ (C, Assembly)
+  - [2110581 Bioinformatics](https://github.com/reisenx/2110581-BIOINFORMATICS): งานในรายวิชาและเฉลยโจทย์ชีวสารสนเทศจาก ROSALIND (Python)
+  - [2110104 Computer Programming (CEDT)](https://github.com/reisenx/2110104-COMP-PROG-CEDT): สรุปเนื้อหาเขียนโปรแกรม C++ สำหรับนิสิตหลักสูตร CEDT ครอบคลุมตัวแปร, control flow, array, string, STL containers และ recursion (C++)
+  - [2110573 Pattern Recognition](https://github.com/reisenx/2110573-PATT-RECOG): การบ้านและแนวข้อสอบกลางภาคเรื่อง K-means, regression, MLE/MAP, GMM, SVM, neural networks, PyTorch, Transformers, generative models และ LLMs (Jupyter Notebook)
+  - [2100301 Engineering Practice](https://github.com/reisenx/2100301-ENGINEERING-PRACTICE): รายงานการฝึกงานที่ Agoda และเทมเพลต LaTeX (TeX)
+  - [2110413 Computer Security](https://github.com/reisenx/2110413-COMP-SECURITY): คลังข้อมูลรายวิชา Computer Security
+  - [2110452 High Performance Architecture](https://github.com/reisenx/2110452-HIGH-PREF-ARCH): โค้ดและรายงาน PDF สำหรับการบ้าน vectorization, loop transformation และ thread-level parallelism (C++, Python, TeX)
+
+### ผลงานการแข่งขันและโปรเจกต์
+
+**การแข่งขันด้าน AI**
+
+- [**Super AI Engineer Season 5**](https://superai.aiat.or.th/2024/) (มิถุนายน 2025): โครงการพัฒนาบุคลากรด้าน AI ระดับชาติโดยสมาคมปัญญาประดิษฐ์ประเทศไทย (AIAT) วรลภย์ ศรีชัยนนท์ คว้า 3 รางวัล ได้แก่
+  - **รองชนะเลิศอันดับ 1** โจทย์ Liver Fibrosis Severity Prediction
+  - **รองชนะเลิศอันดับ 2** โจทย์ Bias Correction GSMaP Prediction
+  - **รองชนะเลิศอันดับ 2** โจทย์ Cognitive Profiling Prediction
+- [**Explainable AI for Ethical Finance Hackathon 2025**](https://www.globalforumethicsai.com/side-events/international-online-hackathon-2025-financial-analysis-agent-with-explainable-ai) (23–27 มิถุนายน 2025): การแข่งขันออนไลน์ระดับนานาชาติภายใต้โครงการ Super AI Engineer Season 5 โดยความร่วมมือของ AIAT และ SCBX ซึ่งเป็นกิจกรรมคู่ขนานของ UNESCO Global Forum on the Ethics of AI ได้รับรางวัล**รองชนะเลิศอันดับ 2** ในโจทย์ Financial Analysis Agent
+- **Long Overdue Debtor prediction, AI Hack Thailand 2025** (ตุลาคม 2025): หัวหน้าทีม (ทีม 5 คน) พัฒนาโมเดลทำนายความน่าจะเป็นการค้างชำระหนี้ระยะยาวของผู้ขอสินเชื่อจากชุดข้อมูล 42 คอลัมน์ที่มีค่าสูญหาย รูปแบบวันที่ไม่สม่ำเสมอ และค่าผิดปกติ สร้าง pipeline ทำความสะอาดและคัดเลือกคุณลักษณะ (IQR capping, quantile binning, ฟีเจอร์สัดส่วนรายได้และวงเงินกู้) ใช้ pseudo-labeling (เกณฑ์ความมั่นใจ <=0.30 และ >=0.70) และผสานโมเดล CatBoost, LightGBM และ logistic regression (40/40/20) ควบคู่กับ AutoGluon baseline
+
+**โปรเจกต์ Machine Learning และ AI**
+
+- [**Traffy Fondue report classification**](https://github.com/reisenx/2110446-DSDE-MIDTERM) (มีนาคม 2026): โมเดลจำแนกข้อความร้องเรียนภาษาไทยแบบ multi-label (`BCEWithLogitsLoss`) จากข้อมูลกว่า 304,284 เรื่องของแพลตฟอร์ม Traffy Fondue (NECTEC และกรุงเทพมหานคร) ไปยัง 12 หน่วยงานราชการ ใช้ pandas, regex, PyThaiNLP, การแบ่งข้อมูลแบบ iterative stratification 90:10, PyTorch DataModule, การ fine-tune โมเดล PhayaThaiBERT แบบ dynamic learning rate และการปรับ threshold โดยเผยแพร่ชุดข้อมูลและโน้ตบุ๊กบน [Kaggle](https://www.kaggle.com/worralopsrichainont)
+- [**Thailand Election 2026 OCR**](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT) (2025/2): โปรเจกต์ปลายภาครายวิชา `2110446 Data Science and Data Engineering` ใช้ Python และ Jupyter Notebook อ่านเอกสารผลการเลือกตั้งทั่วไปของประเทศไทยปี 2026 ด้วย OCR พร้อมวิเคราะห์ข้อมูลเชิงลึก
+- [**Othello AI**](https://github.com/reisenx/2110477-AI-FINAL-PROJECT) ([วิดีโอนำเสนอ YouTube](https://youtu.be/x50E3g-_kqo), 2026/1): โปรเจกต์ปลายภาครายวิชา `2110477 Artificial Intelligence` เปรียบเทียบเอเจนต์ 5 แบบ (Random, Greedy, Minimax, Alpha-Beta pruning แบบ iterative deepening และ move ordering รวมถึง MCTS แบบ UCB1) ทั้งจำนวนโหนดที่ค้นหา เวลาประมวลผล และการแข่งขันแบบพบกันหมด พร้อมเกมที่เล่นได้จริงด้วย `pygame`, ไฟล์ `.exe` สำหรับ Windows และชุดทดสอบ (Python, `pygame`, `uv`, `pytest`)
+- [**AI-generated music detection**](https://youtu.be/KV_gNYmv_i8) (`2110573 Pattern Recognition`): ปฏิบัติหน้าที่ Data Engineer ในทีม 6 คน สร้างชุดข้อมูลสะอาด 10,195 คลิป (เสียง WAV 10 วินาที 44.1 kHz จาก MusicCaps เทียบกับ Suno และ SONICS) เพิ่ม data augmentation ด้วยการบีบอัด MP3 เสียงรบกวน MUSAN การปรับระดับเสียง และการสลับช่วงเสียง 1 วินาที เทรนตัวจำแนก ConvNeXt-Small จาก STFT log-magnitude spectrogram พร้อม sliding-window inference ซึ่งช่วยเพิ่มผลลัพธ์บนชุดทดสอบภายนอก 112 เพลงหลายภาษา จาก accuracy 60% เป็น 77%, F1 จาก 0.37 เป็น 0.76 และ ROC-AUC จาก 0.76 เป็น 0.85 (Min-DCF 0.20) เหนือกว่า baseline อย่าง AASIST, RawNet2 และ ViT
+
+**โปรเจกต์ Software Engineering และโปรเจกต์เพิ่มเติม**
+
+- [**Intania Expo 111**](https://github.com/esc-chula/intania-expo-2025) ([เว็บไซต์](https://expo.intania.org/), กุมภาพันธ์ – เมษายน 2025): Project Manager สำหรับเว็บไซต์งานเปิดบ้านคณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย (28–30 มีนาคม 2025) ที่มีผู้ใช้งานมากกว่า 10,000 คน รองรับการลงทะเบียน ออกบัตรเข้างาน เช็กอิน จองเวิร์กชอป แผนที่ ตารางกิจกรรม และหน้าข้อมูลภาควิชา รับผิดชอบหน้าข้อมูลภาควิชาแบบ MDX ประมาณ 20 หน้า, Dockerfile, การติดตั้ง Google Analytics, การ deploy และตรวจ PR (Next.js 15, React 19, Tailwind CSS, Prisma, Zod, MDX, PostgreSQL, Google OAuth 2.0, Docker)
+- [**iCanteen Game**](https://github.com/OmsinKrissada/icanteen-game) ([เล่นออนไลน์](https://omsinkrissada.github.io/icanteen-game/), 2026): เกมบน Godot / GDScript พัฒนาในทีม 7 คนพร้อมระบบ deploy เว็บบน GitHub Actions รับผิดชอบหน้าเมนูหลัก หน้าเลือกด่าน (สถานะล็อกและดาว) การตั้งค่าด่านและบันทึกความคืบหน้า ระบบกระเป๋าและการถือไอเทม ตัวแปรทักษะผู้เล่น และ UI สอนเล่น
+- [**Pawradise Inn**](https://github.com/Pawradise-Inn/pawradise-inn) ([ตัวอย่างเว็บ](https://pawradise-inn-eight.vercel.app), 2025): โปรเจกต์รายวิชา `2110423 Software Engineering` แพลตฟอร์มจองโรงแรมและบริการสัตว์เลี้ยงพร้อมระบบล็อกอินลูกค้า/พนักงานและชำระเงินด้วย PromptPay QR พัฒนาหน้า React ฝั่งพนักงาน (แถบนำทาง หน้าจัดการ หน้าแก้ไขโปรไฟล์/บริการ) ปรับเปลี่ยน alert เป็นระบบแจ้งเตือน ตรวจโค้ดเชื่อม backend และเขียน Playwright end-to-end tests (React 19, Vite, Tailwind CSS, React Router, Express 5, Prisma 6, PostgreSQL, JWT, Swagger, Playwright, Jest, Docker Compose, Vercel)
+- [High Performance Architecture final project](https://github.com/reisenx/2110452-HPA-FINAL-PROJECT) (2025): โปรเจกต์ปลายภาครายวิชา `2110452 High Performance Architecture` (C++, Docker)
+- [Intania Job Fair 2024](https://career.intania.org/job-fair-2024): Frontend Developer บนเว็บไซต์งานมหกรรมจัดหางานสำหรับนิสิตกว่า 3,000 คน พัฒนาสคริปต์แปลงข้อมูลบริษัทและ server action (Next.js, React, Tailwind CSS; repository เป็น private)
+- [MINDsweeper](https://github.com/reisenx/2110215-PROG-METH-I-PROJECT) ([วิดีโอสาธิต YouTube](https://youtu.be/95Oek8kd3Ic)): โปรเจกต์ปลายภาครายวิชา `2110215 Programming Methodology I` (2024) เกม 2D แนว Minesweeper 9 ด่านพร้อมระบบโล่ป้องกัน พัฒนาด้วย OOP ในภาษา Java และ JavaFX
+- [WebSocket Chat](https://github.com/reisenx/2110471-COMP-NETWORK-I-PROJECT) ([เว็บที่ deploy](https://comp-network-project.onrender.com/)): โปรเจกต์ปลายภาครายวิชา `2110471 Computer Network` (2025) แชตแบบเรียลไทม์ทั้งข้อความส่วนตัวและแชตกลุ่ม พร้อมรายชื่อผู้ใช้ออนไลน์ การแท็ก `@everyone` แจ้งเตือนและเสียง รวมถึงโหมดสว่าง/มืด (Node.js, Express 5, Socket.IO 4, JavaScript, Render)
+- [Computer Engineering Essentials project](https://github.com/reisenx/2110221-COMP-ENG-ESS-PROJECT): โปรเจกต์ปลายภาคแบบ full-stack JavaScript รายวิชา `2110221 Computer Engineering Essentials` (2024)
+- [Seat Randomizer](https://github.com/reisenx/SEAT-RANDOMIZER): โปรแกรมสุ่มที่นั่งสอบสำหรับภาควิชาวิศวกรรมคอมพิวเตอร์ จุฬาลงกรณ์มหาวิทยาลัย (Python, pandas, ฐานข้อมูล CSV)
+
+### กิจกรรมนิสิต (ESC)
+
+**คณะกรรมการนิสิตคณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย (ESC)** — ฝ่ายวิชาการ (พฤษภาคม 2024 – พฤษภาคม 2025) องค์กรนิสิตที่ใหญ่ที่สุดในคณะวิศวกรรมศาสตร์ ประสานงานกับนิสิตและคณาจารย์ทั้ง 12 ภาควิชาเพื่อสนับสนุนนิสิตปริญญาตรีกว่า 5,000 คน ผ่าน 6 โครงการวิชาการที่มีผู้เข้าร่วมรวมกว่า 14,000 คน ได้แก่
+
+- **Intania Starter Kit 2024**: คลังสื่อการเรียนกลางสำหรับนิสิตวิศวะปี 1 (~1,000 คน/ปี; Academic Team)
+- **Get Ready, Freshy! 2024** (~100–200 คน; President, Board of Directors)
+- **Junior Info Session 2024** (Registration Department)
+- **Intania Job Fair 2024** (นิสิต 3,000+ คน; IT Department)
+- **Integration Bee 2025** (~100–200 คน; Vice President, Board of Directors)
+- **Intania Expo 2025** (ผู้ใช้ 10,000+ คน; Project Manager)
+
+### ทักษะ ใบรับรอง และการศึกษา
+
+- **ภาษาโปรแกรม:** C, C++, Python, Java, Kotlin, SQL, JavaScript, TypeScript, GDScript
+- **ML และข้อมูล:** PyTorch, scikit-learn, NumPy, Pandas, Matplotlib, OpenCV, PyThaiNLP, CatBoost, LightGBM, AutoGluon, StarRocks, OpenMetadata
+- **การพัฒนาเว็บ:** React, Next.js, Vite, Node.js, Express, Tailwind CSS, GraphQL, Socket.IO, Prisma, .NET
+- **เครื่องมือและแพลตฟอร์ม:** Git, GitHub Actions, Docker, Kubernetes, PostgreSQL, MSSQL, Vercel, Playwright, Jest, Godot, JavaFX, pygame, uv, LaTeX, VS Code, Claude Code, Cursor
+- **ภาษาต่างประเทศ:** ภาษาไทย (เจ้าของภาษา), ภาษาอังกฤษ (IELTS 7.5), ภาษาญี่ปุ่น (JLPT N5), ภาษาเยอรมัน (Goethe-Zertifikat A1)
+- **ใบรับรอง:** Huawei Certified Cloud Developer Associate (HCCDA) เดือนกันยายน 2026 — สาขา HCCDA-Tech Essentials และ HCCDA-AI
+- **การศึกษา:**
+  - **จุฬาลงกรณ์มหาวิทยาลัย**: วศ.บ. วิศวกรรมคอมพิวเตอร์ (2023 – คาดว่าจะสำเร็จการศึกษาปี 2027), เกรดเฉลี่ยสะสม 3.63
+  - **มหาวิทยาลัยรามคำแหง**: ศศ.บ. ภาษาอังกฤษ (2020 – 2025)
+  - **โรงเรียนสวนกุหลาบวิทยาลัย**: โครงการห้องเรียนพิเศษวิทยาศาสตร์และคณิตศาสตร์ (GATE, รุ่น OSK141) (2020 – 2022)
+
+### ช่องทางติดต่อ
+
+- **LinkedIn:** [worralop-sric](https://www.linkedin.com/in/worralop-sric/)
+- **Email:** [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com)
+- **Discord:** [Discord Profile](https://discord.com/users/503848454771179531)
+- **Instagram:** [bloom.wrls](https://www.instagram.com/bloom.wrls/)
 
 </details>
