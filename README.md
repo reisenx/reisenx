@@ -9,15 +9,14 @@ I work on machine learning, AI, and data science, and I teach programming and ma
 <p align="center">
   <a href="https://drive.google.com/file/d/1sG1Pn5SNav6dfWGz7R86EPNJAJViL1_a/view?usp=sharing"><img src="assets/cta-resume.svg" height="38" alt="Resume (PDF)" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/worralop-sric/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-linkedin-dark.svg" /><img src="assets/cta-linkedin-light.svg" height="38" alt="LinkedIn" /></picture></a>&nbsp;&nbsp;
-  <a href="mailto:worralop.sric@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-email-dark.svg" /><img src="assets/cta-email-light.svg" height="38" alt="Email" /></picture></a>&nbsp;&nbsp;
-  <a href="#thai-version"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-thai-dark.svg" /><img src="assets/cta-thai-light.svg" height="38" alt="ภาษาไทย (Thai version)" /></picture></a>
+  <a href="mailto:worralop.sric@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-email-dark.svg" /><img src="assets/cta-email-light.svg" height="38" alt="Email" /></picture></a>
 </p>
 
 ## Work Experience
 
 <p>
-  <a href="https://github.com/reisenx/2100301-ENGINEERING-PRACTICE"><img src="assets/card-agoda.jpg" width="412" alt="Bloom speaking into a microphone at an Agoda intern session. Backend Software Engineer Intern at Agoda, Tax Core team, May to September 2026: Kotlin, GraphQL, SQL, MSSQL, StarRocks, and OpenMetadata on the tax platform for 6,000,000+ properties in 200+ countries." /></a>&nbsp;&nbsp;
-  <img src="assets/card-singsamut.jpg" width="412" alt="Bloom pointing at a domain and range problem on a projected slide. Guest Math Instructor at Singsamut School: a 6-hour intensive A-Level Math 1 lecture for grade 12 students on 9 December 2026." />
+  <a href="https://github.com/reisenx/2100301-ENGINEERING-PRACTICE"><img src="assets/card-agoda.svg" width="412" alt="Bloom speaking into a microphone at an Agoda intern session. Backend Software Engineer Intern at Agoda, Tax Core team, May to September 2026: Kotlin, GraphQL, SQL, MSSQL, StarRocks, and OpenMetadata on the tax platform for 6,000,000+ properties in 200+ countries." /></a>&nbsp;&nbsp;
+  <img src="assets/card-singsamut.svg" width="412" alt="Bloom pointing at a domain and range problem on a projected slide. Guest Math Instructor at Singsamut School: a 6-hour intensive A-Level Math 1 lecture for grade 12 students on 9 December 2026." />
 </p>
 
 Click the Agoda card to read my internship report, or expand below for full details of both roles.
@@ -54,15 +53,15 @@ Besides engineering work, I enjoy teaching as a tutor, university TA, or just he
 - **Teaching assistant (TA)** at Chula Engineering for **5 semesters** across 5 courses, helping over 1,000 students in total.
 
 <p>
-  <a href="https://github.com/reisenx/2110101-COMP-PROG"><img src="assets/card-2110101.svg" width="412" alt="2110101 Computer Programming: 69 stars, Python study hub in Thai for Chula engineering freshmen" /></a>&nbsp;&nbsp;
-  <a href="https://pixelmathschool.com/tutors/bloom"><img src="assets/card-teaching.svg" width="412" alt="Pixelmath and Chula TA: 4+ years teaching, 1,000+ students, 62+ hours of online courses" /></a>
+  <a href="https://github.com/reisenx/2110101-COMP-PROG"><img src="assets/card-2110101.svg" width="412" alt="2110101 Computer Programming: 150,000+ views, Python, Chula's top study hub in Thai for engineering freshmen" /></a>&nbsp;&nbsp;
+  <a href="https://pixelmathschool.com/tutors/bloom"><img src="assets/card-teaching.svg" width="412" alt="Pixelmath and Chula TA: 4+ years experience, 1,000+ students" /></a>
 </p>
 
 ### Academic Resources
 
 Sharing notes has been a big part of my time in Computer Engineering at Chulalongkorn University. Here are my main study repositories:
 
-- [**2110101 Computer Programming**](https://github.com/reisenx/2110101-COMP-PROG) (Python, 69 stars): Complete Python study hub in Thai for Chula engineering freshmen.
+- [**2110101 Computer Programming**](https://github.com/reisenx/2110101-COMP-PROG) (Python, 150,000+ views, 69 stars): Complete Python study hub in Thai for Chula engineering freshmen.
 - [**2110263 Digital Computer Logic Lab I**](https://github.com/reisenx/2110263-DIG-LOGIC-LAB-I) (19 stars): Step-by-step digital circuit lab guide for second-year Chula computer engineering students.
 - [**2110211 Introduction to Data Structures**](https://github.com/reisenx/2110211-INTRO-DATA-STRUCT) (C++, 17 stars): Worked C++ solutions to data structure problems for second-year Chula computer engineering students.
 
@@ -109,7 +108,7 @@ Assisted lecturers in class, answered Python and C++ debugging questions, helped
 **Academic camps & volunteer teaching**
 
 - **FE Camp 18** (Fundamental Engineering Camp, Chula Engineering): Academic Head (July 2024 to May 2025) and guest math lecturer for Chula Engineering's largest 7-day entrance-exam camp (~300 high school students), overseeing curriculum, textbooks, lectures, and mock exams. Also taught math at **FE Camp 17**.
-- **Peer Tutoring Program (โครงการพี่สอนน้องครั้งที่ 22):** General Chemistry instructor.
+- **Peer Tutoring Program (โครงการพี่สอนน้องครั้งที่ 22):** General Chemistry instructor (5 recorded lectures on YouTube: [Midterm Day 1](https://youtu.be/WwOsS5IokPE), [Midterm Day 2](https://youtu.be/5UkCgkxCV4E), [Final Day 1](https://youtu.be/JarPddrYIeo), [Final Day 2](https://youtu.be/XX01i2s6sko), [Final Day 3](https://youtu.be/_EaLnjBzG-o)).
 - **Chemistry background:** Trained in the POSN (สอวน.) Chemistry track at the Bodindecha center.
 
 </details>
@@ -124,13 +123,13 @@ Assisted lecturers in class, answered Python and C++ debugging questions, helped
 ### Machine Learning and AI
 
 - **Traffy Fondue report classification** ([Repo](https://github.com/reisenx/2110446-DSDE-MIDTERM), [Kaggle](https://www.kaggle.com/worralopsrichainont)): routes 300,000+ Bangkok citizen complaints across 12 government departments using fine-tuned PhayaThaiBERT (PyTorch, PyThaiNLP).
-- **Thailand Election 2026 OCR** ([Repo](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT)): extracts and analyzes Thailand's 2026 election result sheets using OCR (Python, Jupyter).
+- **Thailand Election 2026 OCR** ([Repo](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT), [Video](https://youtu.be/yIXDCJW54C4)): extracts and analyzes Thailand's 2026 election result sheets using OCR (Python, Jupyter).
 - **Othello AI** ([Repo](https://github.com/reisenx/2110477-AI-FINAL-PROJECT), [Video](https://youtu.be/x50E3g-_kqo)): compares greedy, Minimax, Alpha-Beta, and MCTS agents, paired with a playable `pygame` build.
 - **AI-generated music detection** ([Video](https://youtu.be/KV_gNYmv_i8)): ConvNeXt spectrogram classifier where noise augmentation solved shortcut learning and reached ROC-AUC 0.85 on an external test set.
 
 ### Software Engineering
 
-- **Intania Expo 111** ([Repo](https://github.com/esc-chula/intania-expo-2025), [Website](https://expo.intania.org/)): Chula Engineering's 2025 open-house site, serving 10,000+ visitors for registration, activity booking, and schedules. I was Project Manager for team recruitment, planning, and deployment.
+- **Intania Expo 111** ([Repo](https://github.com/esc-chula/intania-expo-2025)): Chula Engineering's 2025 open-house site, serving 10,000+ visitors for registration, activity booking, and schedules. I was Project Manager for team recruitment, planning, and deployment.
 - **iCanteen Game** ([Repo](https://github.com/OmsinKrissada/icanteen-game), [Play Online](https://omsinkrissada.github.io/icanteen-game/)): Godot game where an engineering student buys lunch before a canteen pigeon steals it. I built the main menu, level select, saving, inventory, and tutorial.
 - **Pawradise Inn** ([Repo](https://github.com/Pawradise-Inn/pawradise-inn), [Live Demo](https://pawradise-inn-eight.vercel.app)): pet hotel booking app (React, Express, Prisma). I built the staff pages and Playwright end-to-end tests.
 
@@ -173,42 +172,41 @@ Worked with students and professors across 12 engineering departments supporting
 
 ## Skills
 
-**Languages:**<br/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-python-dark.svg" /><img src="assets/badges/skill-python-light.svg" height="30" alt="Python" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-cpp-dark.svg" /><img src="assets/badges/skill-cpp-light.svg" height="30" alt="C++" /></picture>
+Filled badges highlight my strongest daily tools.
+
+<p><strong>Languages:</strong><br/>
+<img src="assets/badges/skill-python.svg" height="30" alt="Python (strongest)" />
+<img src="assets/badges/skill-cpp.svg" height="30" alt="C++ (strongest)" />
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-java-dark.svg" /><img src="assets/badges/skill-java-light.svg" height="30" alt="Java" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-kotlin-dark.svg" /><img src="assets/badges/skill-kotlin-light.svg" height="30" alt="Kotlin" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-typescript-dark.svg" /><img src="assets/badges/skill-typescript-light.svg" height="30" alt="TypeScript" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-sql-dark.svg" /><img src="assets/badges/skill-sql-light.svg" height="30" alt="SQL" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-sql-dark.svg" /><img src="assets/badges/skill-sql-light.svg" height="30" alt="SQL" /></picture></p>
 
-**ML and Data:**<br/>
+<p><strong>ML and Data:</strong><br/>
+<img src="assets/badges/skill-numpy.svg" height="30" alt="NumPy (strongest)" />
+<img src="assets/badges/skill-pandas.svg" height="30" alt="Pandas (strongest)" />
+<img src="assets/badges/skill-scikit-learn.svg" height="30" alt="scikit-learn (strongest)" />
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-pytorch-dark.svg" /><img src="assets/badges/skill-pytorch-light.svg" height="30" alt="PyTorch" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-scikit-learn-dark.svg" /><img src="assets/badges/skill-scikit-learn-light.svg" height="30" alt="scikit-learn" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-pandas-dark.svg" /><img src="assets/badges/skill-pandas-light.svg" height="30" alt="Pandas" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-numpy-dark.svg" /><img src="assets/badges/skill-numpy-light.svg" height="30" alt="NumPy" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-catboost-dark.svg" /><img src="assets/badges/skill-catboost-light.svg" height="30" alt="CatBoost" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-catboost-dark.svg" /><img src="assets/badges/skill-catboost-light.svg" height="30" alt="CatBoost" /></picture></p>
 
-**Web and Backend:**<br/>
+<p><strong>Web and Backend:</strong><br/>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-react-dark.svg" /><img src="assets/badges/skill-react-light.svg" height="30" alt="React" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-nextjs-dark.svg" /><img src="assets/badges/skill-nextjs-light.svg" height="30" alt="Next.js" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-nodejs-dark.svg" /><img src="assets/badges/skill-nodejs-light.svg" height="30" alt="Node.js" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-graphql-dark.svg" /><img src="assets/badges/skill-graphql-light.svg" height="30" alt="GraphQL" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-postgresql-dark.svg" /><img src="assets/badges/skill-postgresql-light.svg" height="30" alt="PostgreSQL" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-dotnet-dark.svg" /><img src="assets/badges/skill-dotnet-light.svg" height="30" alt=".NET" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-dotnet-dark.svg" /><img src="assets/badges/skill-dotnet-light.svg" height="30" alt=".NET" /></picture></p>
 
-**Tools and Infra:**<br/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-git-dark.svg" /><img src="assets/badges/skill-git-light.svg" height="30" alt="Git" /></picture>
+<p><strong>Tools and Infra:</strong><br/>
+<img src="assets/badges/skill-git.svg" height="30" alt="Git (strongest)" />
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-docker-dark.svg" /><img src="assets/badges/skill-docker-light.svg" height="30" alt="Docker" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-kubernetes-dark.svg" /><img src="assets/badges/skill-kubernetes-light.svg" height="30" alt="Kubernetes" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-starrocks-dark.svg" /><img src="assets/badges/skill-starrocks-light.svg" height="30" alt="StarRocks" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-playwright-dark.svg" /><img src="assets/badges/skill-playwright-light.svg" height="30" alt="Playwright" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/skill-playwright-dark.svg" /><img src="assets/badges/skill-playwright-light.svg" height="30" alt="Playwright" /></picture></p>
 
 ### Spoken Languages
 
-<img src="assets/badges/lang-thai-native.svg" height="30" alt="Thai: Native" />
-<img src="assets/badges/lang-english-ielts.svg" height="30" alt="English: IELTS 7.5" />
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/lang-japanese-n5-dark.svg" /><img src="assets/badges/lang-japanese-n5-light.svg" height="30" alt="Japanese: JLPT N5" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/lang-german-a1-dark.svg" /><img src="assets/badges/lang-german-a1-light.svg" height="30" alt="German: Goethe A1" /></picture>
+<p><img src="assets/badges/lang-thai-native.svg" height="30" alt="Thai: Native" /> <img src="assets/badges/lang-english-ielts.svg" height="30" alt="English: IELTS 7.5" /> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/lang-japanese-n5-dark.svg" /><img src="assets/badges/lang-japanese-n5-light.svg" height="30" alt="Japanese: JLPT N5" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/lang-german-a1-dark.svg" /><img src="assets/badges/lang-german-a1-light.svg" height="30" alt="German: Goethe A1" /></picture></p>
 
 <details>
 <summary>Full skill list</summary>
@@ -232,14 +230,13 @@ Worked with students and professors across 12 engineering departments supporting
 
 <p>
   <a href="https://www.linkedin.com/in/worralop-sric/"><img src="assets/icon-linkedin.svg" width="44" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="mailto:worralop.sric@gmail.com"><img src="assets/icon-gmail.svg" width="44" height="44" alt="Email (worralop.sric@gmail.com)" /></a>&nbsp;&nbsp;
+  <a href="mailto:worralop.sric@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-gmail-dark.svg" /><img src="assets/icon-gmail-light.svg" width="44" height="44" alt="Email (worralop.sric@gmail.com)" /></picture></a>&nbsp;&nbsp;
   <a href="https://discord.com/users/503848454771179531"><img src="assets/icon-discord.svg" width="44" height="44" alt="Discord" /></a>&nbsp;&nbsp;
   <a href="https://www.instagram.com/bloom.wrls/"><img src="assets/icon-instagram.svg" width="44" height="44" alt="Instagram" /></a>
 </p>
 
 Email: [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com) · [Back to top](#top)
 
-<a id="thai-version"></a>
 <details>
 <summary>Thai version</summary>
 
@@ -281,10 +278,10 @@ Email: [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com) · [Back to top
   - `[E001] Wrap-up and CU-ENT Practice with Mock Exams`: 30 ชั่วโมง 40 นาที สรุปเนื้อหาและฝึกทำข้อสอบจำลอง CU-ENT
 - **ค่ายวิชาการและกิจกรรมจิตอาสา**
   - **FE Camp ครั้งที่ 18** (Fundamental Engineering Camp): ประธานฝ่ายวิชาการ (กรกฎาคม 2024 ถึง พฤษภาคม 2025) และวิทยากรพิเศษวิชาคณิตศาสตร์ของค่ายติวสอบเข้ามหาวิทยาลัยที่ใหญ่ที่สุดของคณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย (ระยะเวลา 7 วัน นักเรียนมัธยมปลายประมาณ 300 คน) ดูแลหลักสูตร หนังสือเรียน การบรรยาย และข้อสอบจำลอง รวมถึงเคยเป็นวิทยากรพิเศษวิชาคณิตศาสตร์ใน **FE Camp ครั้งที่ 17**
-  - **โครงการพี่สอนน้องครั้งที่ 22**: วิทยากรสอนวิชาเคมีทั่วไป
+  - **โครงการพี่สอนน้องครั้งที่ 22**: วิทยากรสอนวิชาเคมีทั่วไป (บันทึกการสอน 5 คาบเรียนบน YouTube: [Midterm Day 1](https://youtu.be/WwOsS5IokPE), [Midterm Day 2](https://youtu.be/5UkCgkxCV4E), [Final Day 1](https://youtu.be/JarPddrYIeo), [Final Day 2](https://youtu.be/XX01i2s6sko), [Final Day 3](https://youtu.be/_EaLnjBzG-o))
   - **พื้นฐานด้านเคมี**: เคยผ่านการอบรมค่าย สอวน. เคมี (POSN) ศูนย์โรงเรียนบดินทรเดชา
 - **คลังความรู้และสรุปเนื้อหารายวิชา (ภาควิชาวิศวกรรมคอมพิวเตอร์ จุฬาลงกรณ์มหาวิทยาลัย)**
-  - [2110101 Computer Programming](https://github.com/reisenx/2110101-COMP-PROG) (69 ดาว): สรุปเนื้อหาภาษาไทยสำหรับ Python พื้นฐาน, string, list, function, dictionary, tuple, set, NumPy, OOP, โจทย์ฝึกหัด, เฉลย grader และตัวอย่างข้อสอบ (Python)
+  - [2110101 Computer Programming](https://github.com/reisenx/2110101-COMP-PROG) (ยอดเข้าชมกว่า 150,000 ครั้ง, 69 ดาว): สรุปเนื้อหาภาษาไทยสำหรับ Python พื้นฐาน, string, list, function, dictionary, tuple, set, NumPy, OOP, โจทย์ฝึกหัด, เฉลย grader และตัวอย่างข้อสอบ (Python)
   - [2110263 Digital Computer Logic Laboratory I](https://github.com/reisenx/2110263-DIG-LOGIC-LAB-I) (19 ดาว): คู่มือปฏิบัติการวงจรดิจิทัล 10 แล็บ พร้อมไฟล์จำลอง `.dig` และเฉลยตั้งแต่ logic gates, decoder, adder, flip-flop, counter ถึง state machine (C++, Python)
   - [2110211 Introduction to Data Structures](https://github.com/reisenx/2110211-INTRO-DATA-STRUCT) (17 ดาว): เฉลยโจทย์โครงสร้างข้อมูลด้วย C++ ครอบคลุม STL containers (`pair`, `vector`, `set`, `map`, `stack`, `queue`, `priority_queue`), linked list, binary search tree, unordered map และแนวข้อสอบ competitive programming (C++)
   - [2110327 Algorithm Design](https://github.com/reisenx/2110327-ALGORITHM-DESIGN): ตัวอย่างอัลกอริทึม brute force, sorting, divide and conquer, dynamic programming, greedy algorithms และแบบทดสอบ (C++, Java, Python)
@@ -313,13 +310,13 @@ Email: [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com) · [Back to top
 **โปรเจกต์ Machine Learning และ AI**
 
 - **Traffy Fondue report classification** ([Repo](https://github.com/reisenx/2110446-DSDE-MIDTERM), [Kaggle](https://www.kaggle.com/worralopsrichainont), มีนาคม 2026): โมเดลจำแนกข้อความร้องเรียนภาษาไทยแบบ multi-label (`BCEWithLogitsLoss`) จากข้อมูล 304,284 เรื่องของแพลตฟอร์ม Traffy Fondue (NECTEC และกรุงเทพมหานคร) ไปยัง 12 หน่วยงานราชการ ใช้ pandas, regex, PyThaiNLP, การแบ่งข้อมูล iterative stratification 90:10, PyTorch DataModule, การ fine-tune โมเดล PhayaThaiBERT และปรับ threshold
-- **Thailand Election 2026 OCR** ([Repo](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT), 2025/2): โปรเจกต์ปลายภาครายวิชา `2110446 Data Science and Data Engineering` ใช้ Python และ Jupyter Notebook อ่านเอกสารผลการเลือกตั้งทั่วไปของประเทศไทยปี 2026 ด้วย OCR พร้อมวิเคราะห์ผลคะแนน
+- **Thailand Election 2026 OCR** ([Repo](https://github.com/reisenx/2110446-DSDE-FINAL-PROJECT), [Video](https://youtu.be/yIXDCJW54C4), 2025/2): โปรเจกต์ปลายภาครายวิชา `2110446 Data Science and Data Engineering` ใช้ Python และ Jupyter Notebook อ่านเอกสารผลการเลือกตั้งทั่วไปของประเทศไทยปี 2026 ด้วย OCR พร้อมวิเคราะห์ผลคะแนน
 - **Othello AI** ([Repo](https://github.com/reisenx/2110477-AI-FINAL-PROJECT), [Video](https://youtu.be/x50E3g-_kqo), 2026/1): โปรเจกต์ปลายภาครายวิชา `2110477 Artificial Intelligence` เปรียบเทียบเอเจนต์ 5 แบบ (Random, Greedy, Minimax, Alpha-Beta pruning แบบ iterative deepening และ move ordering รวมถึง MCTS แบบ UCB1) ทั้งจำนวนโหนด เวลาประมวลผล และการแข่งพบกันหมด พร้อมเกมที่เล่นได้จริงด้วย `pygame`, ไฟล์ `.exe` สำหรับ Windows และชุดทดสอบ (Python, `pygame`, `uv`, `pytest`)
 - **AI-generated music detection** ([Video](https://youtu.be/KV_gNYmv_i8), `2110573 Pattern Recognition`): ปฏิบัติหน้าที่ Data Engineer ในทีม 6 คน สร้างชุดข้อมูล 10,195 คลิป (เสียง WAV 10 วินาที 44.1 kHz จาก MusicCaps เทียบกับ Suno และ SONICS) เพิ่ม data augmentation ด้วยการบีบอัด MP3 เสียงรบกวน MUSAN การปรับระดับเสียง และการสลับช่วงเสียง 1 วินาที เทรนตัวจำแนก ConvNeXt-Small จาก STFT spectrogram พร้อม sliding-window inference ซึ่งช่วยเพิ่มผลลัพธ์บนชุดทดสอบภายนอก 112 เพลงหลายภาษา จาก accuracy 60% เป็น 77%, F1 จาก 0.37 เป็น 0.76 และ ROC-AUC จาก 0.76 เป็น 0.85 (Min-DCF 0.20) เหนือกว่า baseline อย่าง AASIST, RawNet2 และ ViT
 
 **โปรเจกต์ Software Engineering และโปรเจกต์เพิ่มเติม**
 
-- **Intania Expo 111** ([Repo](https://github.com/esc-chula/intania-expo-2025), [Website](https://expo.intania.org/), กุมภาพันธ์ ถึง เมษายน 2025): Project Manager สำหรับเว็บไซต์งานเปิดบ้านคณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย (28 ถึง 30 มีนาคม 2025) ที่มีผู้ใช้งานมากกว่า 10,000 คน รองรับการลงทะเบียน ออกบัตรเข้างาน เช็กอิน จองเวิร์กชอป แผนที่ ตารางกิจกรรม และหน้าข้อมูลภาควิชา รับผิดชอบหน้าข้อมูลภาควิชาแบบ MDX ประมาณ 20 หน้า, Dockerfile, การติดตั้ง Google Analytics, การ deploy และตรวจ PR (Next.js 15, React 19, Tailwind CSS, Prisma, Zod, MDX, PostgreSQL, Google OAuth 2.0, Docker)
+- **Intania Expo 111** ([Repo](https://github.com/esc-chula/intania-expo-2025), กุมภาพันธ์ ถึง เมษายน 2025): Project Manager สำหรับเว็บไซต์งานเปิดบ้านคณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย (28 ถึง 30 มีนาคม 2025) ที่มีผู้ใช้งานมากกว่า 10,000 คน รองรับการลงทะเบียน ออกบัตรเข้างาน เช็กอิน จองเวิร์กชอป แผนที่ ตารางกิจกรรม และหน้าข้อมูลภาควิชา รับผิดชอบหน้าข้อมูลภาควิชาแบบ MDX ประมาณ 20 หน้า, Dockerfile, การติดตั้ง Google Analytics, การ deploy และตรวจ PR (Next.js 15, React 19, Tailwind CSS, Prisma, Zod, MDX, PostgreSQL, Google OAuth 2.0, Docker)
 - **iCanteen Game** ([Repo](https://github.com/OmsinKrissada/icanteen-game), [Play Online](https://omsinkrissada.github.io/icanteen-game/), 2026): เกมบน Godot / GDScript พัฒนาในทีม 7 คนพร้อม deploy เว็บบน GitHub Actions รับผิดชอบหน้าเมนูหลัก หน้าเลือกด่าน (สถานะล็อกและดาว) การตั้งค่าด่านและบันทึกความคืบหน้า ระบบกระเป๋าและการถือไอเทม ตัวแปรทักษะผู้เล่น และ UI สอนเล่น
 - **Pawradise Inn** ([Repo](https://github.com/Pawradise-Inn/pawradise-inn), [Live Demo](https://pawradise-inn-eight.vercel.app), 2025): โปรเจกต์รายวิชา `2110423 Software Engineering` แพลตฟอร์มจองโรงแรมและบริการสัตว์เลี้ยงพร้อมระบบล็อกอินลูกค้า/พนักงานและชำระเงินด้วย PromptPay QR พัฒนาหน้า React ฝั่งพนักงาน (แถบนำทาง หน้าจัดการ หน้าแก้ไขโปรไฟล์/บริการ) ปรับเปลี่ยน alert เป็นระบบแจ้งเตือน ตรวจโค้ดเชื่อม backend และเขียน Playwright E2E tests (React 19, Vite, Tailwind CSS, React Router, Express 5, Prisma 6, PostgreSQL, JWT, Swagger, Playwright, Jest, Docker Compose, Vercel)
 - [High Performance Architecture final project](https://github.com/reisenx/2110452-HPA-FINAL-PROJECT) (2025): โปรเจกต์ปลายภาครายวิชา `2110452` (C++, Docker)
