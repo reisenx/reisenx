@@ -202,7 +202,14 @@ The largest student organization in Chula Engineering; collaborated with student
 
 # Contact
 
-[LinkedIn](https://www.linkedin.com/in/worralop-sric/) · [Email (worralop.sric@gmail.com)](mailto:worralop.sric@gmail.com) · [Discord](https://discord.com/users/503848454771179531) · [Instagram](https://www.instagram.com/bloom.wrls/)
+<p>
+  <a href="https://www.linkedin.com/in/worralop-sric/"><img src="assets/icon-linkedin.svg" width="40" height="40" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:worralop.sric@gmail.com"><img src="assets/icon-gmail.svg" width="40" height="40" alt="Email (worralop.sric@gmail.com)" /></a>&nbsp;
+  <a href="https://discord.com/users/503848454771179531"><img src="assets/icon-discord.svg" width="40" height="40" alt="Discord" /></a>&nbsp;
+  <a href="https://www.instagram.com/bloom.wrls/"><img src="assets/icon-instagram.svg" width="40" height="40" alt="Instagram" /></a>
+</p>
+
+Email: [worralop.sric@gmail.com](mailto:worralop.sric@gmail.com)
 
 <details>
 <summary>Thai version</summary>
